@@ -4,6 +4,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 html{overflow-x:clip}
+[hidden]{display:none!important}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 clamp(20px,1.1vw + 14px,25px)/1.4 var(--hand);overflow-x:clip;position:relative}
 h1,h2,h3{font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
 h2{font-size:clamp(38px,5.6vw,72px)}
@@ -110,7 +111,7 @@ main .up{position:relative;z-index:2}
  .todo,.todo.big{grid-template-columns:1fr;width:auto;margin-left:0!important;gap:10px}.todo.big .bub,.bub{width:180px;height:172px}.todo:nth-child(even) .bub{margin-left:auto}
  .chairs{gap:10px}.chairs span{display:none}.chairs b{font-size:21px}
  .in p{padding-right:40px}
- .night{background-position:58% 100%}
+ .night{background-position:46% 100%}
  #me{width:74px;margin:-33px 0 0 -37px}
  .stage canvas{width:100vw}
 }
