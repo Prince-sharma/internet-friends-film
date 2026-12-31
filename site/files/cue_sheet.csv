@@ -1,0 +1,258 @@
+start,start_s,bar_72bpm,track,shot,cue
+0:00.0,0,1.0,MUSIC,,I. Little Bit begins
+0:00.0,0,1.0,SCENE SOUND,1.01,"Tape air, felt piano motif, pencil on each word"
+0:07.2,7.2,3.16,SCENE SOUND,1.02,"Footsteps, chair scrape, keys"
+0:10.2,10.15,4.04,SCENE SOUND,1.03,"Modem, written from scratch; music holds its breath"
+0:12.9,12.9,4.87,TRANSITION,1.03,"Ink flood: soft whoosh, then pop"
+0:13.3,13.35,5.0,SCENE SOUND,1.04,"Mains hum, warm synth swell, sub"
+0:18.3,18.33,6.5,SCENE SOUND,1.05,"Bubble pop, marimba and pizzicato, air rushing by speed"
+0:24.6,24.6,8.38,MUSIC,,II. Hi! Hi! begins
+0:24.6,24.6,8.38,SCENE SOUND,2.01,Room-of-people murmur made of soft pops
+0:26.7,26.667,9.0,SCENE SOUND,2.02,"Bubble-on-bubble squeak, blips"
+0:27.1,27.067,9.12,DIALOGUE LETTERING,2.02,"10 words of pencil, following the reveal"
+0:30.0,29.967,9.99,TRANSITION,2.02,"Zoom through a bubble: soft whoosh, then pop"
+0:30.4,30.417,10.13,SCENE SOUND,2.03,Celesta answers each place name
+0:30.8,30.817,10.25,DIALOGUE LETTERING,2.03,"11 words of pencil, following the reveal"
+0:34.6,34.583,11.38,SCENE SOUND,2.04,"A single firefly note, high; returns in the last scene"
+0:35.0,34.983,11.5,DIALOGUE LETTERING,2.04,"16 words of pencil, following the reveal"
+0:41.3,41.25,13.38,SCENE SOUND,2.05,Marimba slips a semitone
+0:41.7,41.65,13.5,DIALOGUE LETTERING,2.05,"11 words of pencil, following the reveal"
+0:45.4,45.417,14.63,SCENE SOUND,2.06,"Flick, slide whistle on low strings, silence for one beat"
+0:45.8,45.817,14.75,DIALOGUE LETTERING,2.06,"1 words of pencil, following the reveal"
+0:48.3,48.334,15.5,SCENE SOUND,2.07,"Pop, wrong pop"
+0:48.7,48.733,15.62,DIALOGUE LETTERING,2.07,"8 words of pencil, following the reveal"
+0:51.7,51.667,16.5,SCENE SOUND,2.08,Glass bells for the galaxy
+0:52.1,52.067,16.62,DIALOGUE LETTERING,2.08,"11 words of pencil, following the reveal"
+0:55.8,55.834,17.75,SCENE SOUND,2.09,Two mouse clicks
+0:56.2,56.233,17.87,DIALOGUE LETTERING,2.09,"3 words of pencil, following the reveal"
+0:57.5,57.5,18.25,SCENE SOUND,2.10,Room tone under the score
+1:00.0,60.0,19.0,SCENE SOUND,2.11,"Four-note chiptune fragment, original"
+1:00.4,60.4,19.12,DIALOGUE LETTERING,2.11,"6 words of pencil, following the reveal"
+1:02.5,62.5,19.75,SCENE SOUND,2.12,"Pizzicato argument, two voices"
+1:02.9,62.9,19.87,DIALOGUE LETTERING,2.12,"24 words of pencil, following the reveal"
+1:10.4,70.417,22.13,SCENE SOUND,2.13,Low pluck
+1:10.8,70.817,22.25,DIALOGUE LETTERING,2.13,"14 words of pencil, following the reveal"
+1:15.4,75.417,23.63,SCENE SOUND,2.14,Bit-crushed blips
+1:15.8,75.817,23.75,DIALOGUE LETTERING,2.14,"14 words of pencil, following the reveal"
+1:20.4,80.417,25.13,SCENE SOUND,2.15,"Glass bells, then a record-stop"
+1:20.8,80.817,25.25,DIALOGUE LETTERING,2.15,"8 words of pencil, following the reveal"
+1:26.2,86.217,26.87,TRANSITION,2.15,"Zoom through a bubble: soft whoosh, then pop"
+1:26.7,86.667,27.0,MUSIC,,II. Hi! Hi! (variation) begins
+1:26.7,86.667,27.0,SCENE SOUND,3.01,Each joke gets its own tiny toy instrument; no quoted tunes
+1:27.1,87.067,27.12,DIALOGUE LETTERING,3.01,"30 words of pencil, following the reveal"
+1:38.7,98.717,30.62,TRANSITION,3.01,"Zoom through a bubble: soft whoosh, then pop"
+1:39.2,99.167,30.75,SCENE SOUND,3.02,"Pop, pop, slam"
+1:39.6,99.567,30.87,DIALOGUE LETTERING,3.02,"15 words of pencil, following the reveal"
+1:44.6,104.583,32.38,SCENE SOUND,3.03,Disk ticks as a hi-hat pattern
+1:45.0,104.983,32.5,DIALOGUE LETTERING,3.03,"38 words of pencil, following the reveal"
+1:52.9,112.917,34.88,SCENE SOUND,3.04,First chord that sounds like Trust (VIII)
+1:53.3,113.317,35.0,DIALOGUE LETTERING,3.04,"31 words of pencil, following the reveal"
+2:03.8,123.75,38.12,SCENE SOUND,3.05,Pizzicato stops
+2:04.2,124.15,38.24,DIALOGUE LETTERING,3.05,"22 words of pencil, following the reveal"
+2:11.2,131.25,40.38,SCENE SOUND,3.06,"Rubber bounce, chair creak"
+2:11.7,131.65,40.49,DIALOGUE LETTERING,3.06,"1 words of pencil, following the reveal"
+2:14.2,134.167,41.25,SCENE SOUND,3.07,"Keys, long fan note, done-chime"
+2:14.6,134.567,41.37,DIALOGUE LETTERING,3.07,"5 words of pencil, following the reveal"
+2:17.5,137.5,42.25,SCENE SOUND,3.08,Wall sound resolves to the home chord
+2:17.9,137.9,42.37,DIALOGUE LETTERING,3.08,"4 words of pencil, following the reveal"
+2:19.6,139.55,42.87,TRANSITION,3.08,"Bubble opens on the next scene: soft whoosh, then pop"
+2:20.0,140.0,43.0,MUSIC,,III. Goodnight begins
+2:20.0,140.0,43.0,SCENE SOUND,4.01,"Felt piano returns, warmer"
+2:20.4,140.4,43.12,DIALOGUE LETTERING,4.01,"5 words of pencil, following the reveal"
+2:22.5,142.5,43.75,SCENE SOUND,4.02,Piano and celesta in thirds
+2:22.9,142.9,43.87,DIALOGUE LETTERING,4.02,"29 words of pencil, following the reveal"
+2:32.1,152.083,46.62,SCENE SOUND,4.03,Pencil textures
+2:32.5,152.483,46.74,DIALOGUE LETTERING,4.03,"8 words of pencil, following the reveal"
+2:35.4,155.417,47.62,SCENE SOUND,4.04,"Same three chords, twice"
+2:35.8,155.817,47.74,DIALOGUE LETTERING,4.04,"25 words of pencil, following the reveal"
+2:43.3,163.3,49.99,TRANSITION,4.04,"Zoom through a bubble: soft whoosh, then pop"
+2:43.7,163.75,50.12,SCENE SOUND,4.05,"Toy orchestra, twice as dense"
+2:44.1,164.15,50.24,DIALOGUE LETTERING,4.05,"33 words of pencil, following the reveal"
+2:55.0,174.967,53.49,TRANSITION,4.05,"Zoom through a bubble: soft whoosh, then pop"
+2:55.4,175.417,53.62,SCENE SOUND,4.06,Home chord
+2:55.8,175.817,53.74,DIALOGUE LETTERING,4.06,"7 words of pencil, following the reveal"
+2:58.7,178.75,54.62,SCENE SOUND,4.07,Thought bubble as a breath
+2:59.1,179.15,54.74,DIALOGUE LETTERING,4.07,"15 words of pencil, following the reveal"
+3:04.2,184.167,56.25,SCENE SOUND,4.08,"Pizzicato conversation, five voices"
+3:04.6,184.567,56.37,DIALOGUE LETTERING,4.08,"38 words of pencil, following the reveal"
+3:16.7,196.667,60.0,SCENE SOUND,4.09,"Celesta, sugar-bright"
+3:17.1,197.067,60.12,DIALOGUE LETTERING,4.09,"38 words of pencil, following the reveal"
+3:28.7,208.75,63.62,SCENE SOUND,4.10,"Her motif: the same rising fifth, mirrored"
+3:29.1,209.15,63.74,DIALOGUE LETTERING,4.10,"20 words of pencil, following the reveal"
+3:35.4,215.417,65.62,SCENE SOUND,4.11,Paper
+3:35.8,215.817,65.74,DIALOGUE LETTERING,4.11,"9 words of pencil, following the reveal"
+3:39.2,219.167,66.75,SCENE SOUND,4.12,His motif and hers overlap for the first time
+3:39.6,219.567,66.87,DIALOGUE LETTERING,4.12,"22 words of pencil, following the reveal"
+3:47.5,227.5,69.25,SCENE SOUND,4.13,Two-hand piano
+3:47.9,227.9,69.37,DIALOGUE LETTERING,4.13,"20 words of pencil, following the reveal"
+3:54.2,234.167,71.25,SCENE SOUND,4.14,"Motif, unfinished"
+3:54.6,234.567,71.37,DIALOGUE LETTERING,4.14,"10 words of pencil, following the reveal"
+3:59.2,239.167,72.75,SCENE SOUND,4.15,Fan winds down. Two seconds of real silence
+4:02.9,242.917,73.87,SCENE SOUND,4.16,Motif finished by the other piano hand
+4:03.3,243.317,73.99,DIALOGUE LETTERING,4.16,"14 words of pencil, following the reveal"
+4:09.6,249.55,75.86,TRANSITION,4.16,"Bubble opens on the next scene: soft whoosh, then pop"
+4:10.0,250.0,76.0,MUSIC,,III. Goodnight (deepening) begins
+4:10.0,250.0,76.0,SCENE SOUND,5.01,"Low brass-like organ, one bar"
+4:10.4,250.4,76.12,DIALOGUE LETTERING,5.01,"35 words of pencil, following the reveal"
+4:20.8,260.8,79.24,TRANSITION,5.01,"Zoom through a bubble: soft whoosh, then pop"
+4:21.2,261.25,79.38,SCENE SOUND,5.02,Toy orchestra blurs into a warm drone
+4:21.6,261.65,79.49,DIALOGUE LETTERING,5.02,"20 words of pencil, following the reveal"
+4:29.1,269.133,81.74,TRANSITION,5.02,"Zoom through a bubble: soft whoosh, then pop"
+4:29.6,269.583,81.87,SCENE SOUND,5.03,"Trust chord again, naive version"
+4:30.0,269.983,81.99,DIALOGUE LETTERING,5.03,"42 words of pencil, following the reveal"
+4:43.3,283.333,86.0,SCENE SOUND,5.04,One comic beat of nothing
+4:43.7,283.733,86.12,DIALOGUE LETTERING,5.04,"23 words of pencil, following the reveal"
+4:50.8,290.833,88.25,SCENE SOUND,5.05,Tutting pizzicato
+4:51.2,291.233,88.37,DIALOGUE LETTERING,5.05,"30 words of pencil, following the reveal"
+4:60.0,299.967,90.99,TRANSITION,5.05,"Zoom through a bubble: soft whoosh, then pop"
+5:00.4,300.417,91.12,SCENE SOUND,5.06,Drone thickens
+5:00.8,300.817,91.24,DIALOGUE LETTERING,5.06,"12 words of pencil, following the reveal"
+5:06.6,306.633,92.99,TRANSITION,5.06,"Zoom through a bubble: soft whoosh, then pop"
+5:07.1,307.083,93.12,SCENE SOUND,5.07,Everything out but two pianos
+5:07.5,307.483,93.24,DIALOGUE LETTERING,5.07,"38 words of pencil, following the reveal"
+5:19.2,319.167,96.75,SCENE SOUND,5.08,"Piano, almost nothing"
+5:19.6,319.567,96.87,DIALOGUE LETTERING,5.08,"13 words of pencil, following the reveal"
+5:25.8,325.833,98.75,SCENE SOUND,5.09,"Goodnight motif, whole this time"
+5:26.2,326.233,98.87,DIALOGUE LETTERING,5.09,"15 words of pencil, following the reveal"
+5:32.9,332.883,100.86,TRANSITION,5.09,"Bubble opens on the next scene: soft whoosh, then pop"
+5:33.3,333.333,101.0,MUSIC,,IV. Birches / the planet begins
+5:33.3,333.333,101.0,SCENE SOUND,6.01,"Pulse starts, 72 bpm quarter notes"
+5:33.7,333.733,101.12,DIALOGUE LETTERING,6.01,"12 words of pencil, following the reveal"
+5:37.9,337.917,102.37,SCENE SOUND,6.02,"Score stops. Footsteps, suitcase wheels, birds"
+5:38.3,338.317,102.49,DIALOGUE LETTERING,6.02,"2 words of pencil, following the reveal"
+5:42.9,342.917,103.87,SCENE SOUND,6.03,Strings enter with the leaves
+5:43.3,343.317,103.99,DIALOGUE LETTERING,6.03,"14 words of pencil, following the reveal"
+5:50.4,350.417,106.12,SCENE SOUND,6.04,"Motif on solo piano, then nothing"
+5:55.4,355.383,107.61,TRANSITION,6.04,"Bubble opens on the next scene: soft whoosh, then pop"
+5:55.8,355.833,107.75,SCENE SOUND,6.05,"Our own tune, in the spirit of a cheerful 80s song; no quotation"
+6:07.1,367.05,111.11,TRANSITION,6.05,"Zoom through a bubble: soft whoosh, then pop"
+6:07.5,367.5,111.25,SCENE SOUND,6.06,"Organ pedal, piano arpeggio, sub. Awe, not triumph"
+6:19.6,379.55,114.86,TRANSITION,6.06,"Bubble opens on the next scene: soft whoosh, then pop"
+6:20.0,380.0,115.0,MUSIC,,V. Platforms begins
+6:20.0,380.0,115.0,SCENE SOUND,7.01,Motif in minor
+6:20.4,380.4,115.12,DIALOGUE LETTERING,7.01,"24 words of pencil, following the reveal"
+6:27.9,387.917,117.38,SCENE SOUND,7.02,"Pulse, uneven"
+6:28.3,388.317,117.5,DIALOGUE LETTERING,7.02,"24 words of pencil, following the reveal"
+6:35.8,395.833,119.75,SCENE SOUND,7.03,A tone that never quite stops falling
+6:36.2,396.233,119.87,DIALOGUE LETTERING,7.03,"33 words of pencil, following the reveal"
+6:46.7,406.667,123.0,SCENE SOUND,7.04,Sub; organ clusters
+6:53.7,413.717,125.12,TRANSITION,7.04,"Zoom through a bubble: soft whoosh, then pop"
+6:54.2,414.167,125.25,SCENE SOUND,7.05,"Piano, plain"
+6:54.6,414.567,125.37,DIALOGUE LETTERING,7.05,"21 words of pencil, following the reveal"
+7:01.2,421.25,127.38,SCENE SOUND,7.06,"Pizz, tired"
+7:01.6,421.65,127.49,DIALOGUE LETTERING,7.06,"8 words of pencil, following the reveal"
+7:04.6,424.583,128.37,SCENE SOUND,7.07,Low organ
+7:05.0,424.983,128.49,DIALOGUE LETTERING,7.07,"21 words of pencil, following the reveal"
+7:11.7,431.667,130.5,SCENE SOUND,7.08,Drops to one held note
+7:12.1,432.067,130.62,DIALOGUE LETTERING,7.08,"13 words of pencil, following the reveal"
+7:16.6,436.633,131.99,TRANSITION,7.08,"Ink flood: soft whoosh, then pop"
+7:17.1,437.083,132.12,SCENE SOUND,7.09,"Pipe organ, bowed low strings, no percussion"
+7:28.8,448.75,135.62,SCENE SOUND,7.10,Organ loses its bass; machine-like piano
+7:35.0,454.967,137.49,TRANSITION,7.10,"Zoom through a bubble: soft whoosh, then pop"
+7:35.4,455.417,137.63,SCENE SOUND,7.11,"Every toy instrument from chapter 3, at once, no gaps"
+7:35.8,455.817,137.75,DIALOGUE LETTERING,7.11,"15 words of pencil, following the reveal"
+7:46.2,466.25,140.88,SCENE SOUND,7.12,The river cuts to nothing
+7:46.6,466.65,140.99,DIALOGUE LETTERING,7.12,"8 words of pencil, following the reveal"
+7:50.0,469.967,141.99,TRANSITION,7.12,"Zoom through a bubble: soft whoosh, then pop"
+7:50.4,470.417,142.13,SCENE SOUND,7.13,"Room tone. Felt piano, two notes"
+7:50.8,470.817,142.25,DIALOGUE LETTERING,7.13,"10 words of pencil, following the reveal"
+7:56.7,476.667,144.0,SCENE SOUND,7.14,"Motif, wrong harmony"
+7:57.1,477.067,144.12,DIALOGUE LETTERING,7.14,"41 words of pencil, following the reveal"
+8:10.0,490.0,148.0,SCENE SOUND,7.15,"Three keys at once, politely"
+8:10.4,490.4,148.12,DIALOGUE LETTERING,7.15,"40 words of pencil, following the reveal"
+8:23.3,503.333,152.0,SCENE SOUND,7.16,"Trust chord, one voice"
+8:23.7,503.733,152.12,DIALOGUE LETTERING,7.16,"28 words of pencil, following the reveal"
+8:32.9,512.883,154.86,TRANSITION,7.16,"Zoom through a bubble: soft whoosh, then pop"
+8:33.3,513.333,155.0,MUSIC,,VI. Faucet begins
+8:33.3,513.333,155.0,SCENE SOUND,8.01,Air
+8:36.2,516.25,155.88,SCENE SOUND,8.02,"A perfect interval, slightly too perfect"
+8:36.6,516.65,155.99,DIALOGUE LETTERING,8.02,"7 words of pencil, following the reveal"
+8:41.2,521.25,157.38,SCENE SOUND,8.03,"One soft ""hi"" blip in 40 places"
+8:41.6,521.65,157.49,DIALOGUE LETTERING,8.03,"1 words of pencil, following the reveal"
+8:45.4,525.417,158.63,SCENE SOUND,8.04,Room
+8:47.9,527.917,159.38,SCENE SOUND,8.05,Water-like piano repeated note
+8:48.3,528.317,159.5,DIALOGUE LETTERING,8.05,"47 words of pencil, following the reveal"
+9:03.3,543.333,164.0,SCENE SOUND,8.06,Blip
+9:03.7,543.733,164.12,DIALOGUE LETTERING,8.06,"20 words of pencil, following the reveal"
+9:10.0,550.0,166.0,SCENE SOUND,8.07,"Two pianos in unison, then apart"
+9:10.4,550.4,166.12,DIALOGUE LETTERING,8.07,"25 words of pencil, following the reveal"
+9:18.8,558.75,168.63,SCENE SOUND,8.08,Celesta: one tick per bit
+9:19.2,559.15,168.75,DIALOGUE LETTERING,8.08,"52 words of pencil, following the reveal"
+9:35.4,575.417,173.63,SCENE SOUND,8.09,"Piano, spare"
+9:35.8,575.817,173.75,DIALOGUE LETTERING,8.09,"40 words of pencil, following the reveal"
+9:48.3,588.333,177.5,SCENE SOUND,8.10,Quick pizz agreement
+9:48.7,588.733,177.62,DIALOGUE LETTERING,8.10,"33 words of pencil, following the reveal"
+9:58.8,598.75,180.63,SCENE SOUND,8.11,Harmony thins to a fifth
+9:59.2,599.15,180.75,DIALOGUE LETTERING,8.11,"24 words of pencil, following the reveal"
+10:08.3,608.333,183.5,SCENE SOUND,8.12,"First map's toy tune, played by a music box with no maker"
+10:08.7,608.733,183.62,DIALOGUE LETTERING,8.12,"26 words of pencil, following the reveal"
+10:17.5,617.5,186.25,SCENE SOUND,8.13,Chatter; cut
+10:17.9,617.9,186.37,DIALOGUE LETTERING,8.13,"24 words of pencil, following the reveal"
+10:25.4,625.417,188.63,SCENE SOUND,8.14,"Strings from the birches, slightly out of tune"
+10:25.8,625.817,188.75,DIALOGUE LETTERING,8.14,"30 words of pencil, following the reveal"
+10:36.7,636.667,192.0,SCENE SOUND,8.15,Loop with a seam you can hear
+10:37.1,637.067,192.12,DIALOGUE LETTERING,8.15,"14 words of pencil, following the reveal"
+10:41.2,641.217,193.37,TRANSITION,8.15,"Zoom through a bubble: soft whoosh, then pop"
+10:41.7,641.667,193.5,SCENE SOUND,8.16,"Dense murmur, no words; three quiet piano notes"
+10:42.1,642.067,193.62,DIALOGUE LETTERING,8.16,"85 words of pencil, following the reveal"
+11:00.0,660.0,199.0,MUSIC,,VII. Static begins
+11:00.0,660.0,199.0,SCENE SOUND,9.01,Glass pad: beautiful and airless
+11:00.4,660.4,199.12,DIALOGUE LETTERING,9.01,"8 words of pencil, following the reveal"
+11:04.2,664.167,200.25,SCENE SOUND,9.02,"Same three chords, perfectly quantised"
+11:04.6,664.567,200.37,DIALOGUE LETTERING,9.02,"33 words of pencil, following the reveal"
+11:15.0,675.0,203.5,SCENE SOUND,9.03,The chord repeats
+11:15.4,675.4,203.62,DIALOGUE LETTERING,9.03,"16 words of pencil, following the reveal"
+11:20.4,680.417,205.13,SCENE SOUND,9.04,"Celesta sugar theme, copied note for note"
+11:20.8,680.817,205.25,DIALOGUE LETTERING,9.04,"22 words of pencil, following the reveal"
+11:27.9,687.917,207.38,SCENE SOUND,9.05,"Chord, higher"
+11:28.3,688.317,207.5,DIALOGUE LETTERING,9.05,"15 words of pencil, following the reveal"
+11:33.3,693.333,209.0,SCENE SOUND,9.06,Single glass tone
+11:36.7,696.667,210.0,SCENE SOUND,9.07,"Organ and strings build to a cut; then the line, alone"
+11:59.7,719.667,216.9,SCENE SOUND,9.08,"Room tone, 3 s before any note"
+12:06.7,726.667,219.0,MUSIC,,VIII. Trust begins
+12:06.7,726.667,219.0,SCENE SOUND,10.01,"A modem remembered: two notes of it, on piano"
+12:07.1,727.067,219.12,DIALOGUE LETTERING,10.01,"3 words of pencil, following the reveal"
+12:09.6,729.583,219.88,SCENE SOUND,10.02,Pulse returns at 72. First bass since the cut
+12:15.8,735.8,221.74,TRANSITION,10.02,"Zoom through a bubble: soft whoosh, then pop"
+12:16.3,736.25,221.88,SCENE SOUND,10.03,One note per arrival; together they spell the motif
+12:16.7,736.65,222.0,DIALOGUE LETTERING,10.03,"1 words of pencil, following the reveal"
+12:25.8,745.8,224.74,TRANSITION,10.03,"Zoom through a bubble: soft whoosh, then pop"
+12:26.3,746.25,224.88,SCENE SOUND,10.04,"Home chord, first time since 4"
+12:26.7,746.65,225.0,DIALOGUE LETTERING,10.04,"16 words of pencil, following the reveal"
+12:31.7,751.667,226.5,SCENE SOUND,10.05,Piano alone
+12:32.1,752.067,226.62,DIALOGUE LETTERING,10.05,"17 words of pencil, following the reveal"
+12:37.5,757.5,228.25,SCENE SOUND,10.06,"His motif, major sixth added"
+12:37.9,757.9,228.37,DIALOGUE LETTERING,10.06,"56 words of pencil, following the reveal"
+12:55.0,775.0,233.5,SCENE SOUND,10.07,"Trust chord, hesitant"
+12:55.4,775.4,233.62,DIALOGUE LETTERING,10.07,"48 words of pencil, following the reveal"
+13:10.4,790.417,238.13,SCENE SOUND,10.08,Offstage running steps. Paper-tearing crash
+13:10.8,790.817,238.25,DIALOGUE LETTERING,10.08,"4 words of pencil, following the reveal"
+13:14.6,794.583,239.38,SCENE SOUND,10.09,"One organ chord, completely serious"
+13:15.0,794.983,239.5,DIALOGUE LETTERING,10.09,"4 words of pencil, following the reveal"
+13:17.1,797.067,240.12,DIALOGUE LETTERING,10.10,"22 words of pencil, following the reveal"
+13:24.2,804.167,242.25,SCENE SOUND,10.11,Chord held... released on the last word
+13:24.6,804.567,242.37,DIALOGUE LETTERING,10.11,"23 words of pencil, following the reveal"
+13:33.3,813.333,245.0,SCENE SOUND,10.12,Pencil becomes rhythm
+13:33.7,813.733,245.12,DIALOGUE LETTERING,10.12,"23 words of pencil, following the reveal"
+13:40.8,820.833,247.25,SCENE SOUND,10.13,Every link adds a voice to the chord
+13:41.2,821.233,247.37,DIALOGUE LETTERING,10.13,"15 words of pencil, following the reveal"
+13:48.7,828.717,249.62,TRANSITION,10.13,"Zoom through a bubble: soft whoosh, then pop"
+13:49.2,829.167,249.75,SCENE SOUND,10.14,"Full trust chord, warm, no bass drop"
+13:49.6,829.567,249.87,DIALOGUE LETTERING,10.14,"5 words of pencil, following the reveal"
+13:59.5,839.55,252.86,TRANSITION,10.14,"Zoom through a bubble: soft whoosh, then pop"
+14:00.0,840.0,253.0,MUSIC,,"IX. Goodnight, internet friends begins"
+14:00.0,840.0,253.0,SCENE SOUND,11.01,The crowd is loud; the corridor is not
+14:00.4,840.4,253.12,DIALOGUE LETTERING,11.01,"2 words of pencil, following the reveal"
+14:08.7,848.717,255.62,TRANSITION,11.01,"Bubble opens on the next scene: soft whoosh, then pop"
+14:09.2,849.167,255.75,SCENE SOUND,11.02,"Celesta answers each place, the way it did when he was 11"
+14:09.6,849.567,255.87,DIALOGUE LETTERING,11.02,"12 words of pencil, following the reveal"
+14:13.8,853.75,257.12,SCENE SOUND,11.03,The firefly note
+14:14.1,854.15,257.25,DIALOGUE LETTERING,11.03,"15 words of pencil, following the reveal"
+14:20.4,860.417,259.13,SCENE SOUND,11.04,"Pizzicato returns, slower, older"
+14:20.8,860.817,259.25,DIALOGUE LETTERING,11.04,"2 words of pencil, following the reveal"
+14:26.2,866.25,260.88,SCENE SOUND,11.05,Strings gather
+14:26.6,866.65,261.0,DIALOGUE LETTERING,11.05,"5 words of pencil, following the reveal"
+14:28.8,868.75,261.62,SCENE SOUND,11.06,Fan... then no fan
+14:35.4,875.417,263.63,SCENE SOUND,11.07,"Road, window down"
+14:40.4,880.417,265.13,SCENE SOUND,11.08,"Motif on felt piano, a last note, then crickets. The music is gone before the picture"
+15:10.4,910.417,274.13,SCENE SOUND,11.09,"Night air, out"

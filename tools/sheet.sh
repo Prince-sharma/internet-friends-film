@@ -1,0 +1,3 @@
+#!/bin/zsh
+# usage: ./sheet.sh name cols width shots...
+V=previews; n=$1; c=$2; w=$3; shift 3; node project/src/film-stills.mjs $V/$n.png $c $w "$@" 2>&1 | tail -8

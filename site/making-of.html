@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to make a comic move: the making of Internet Friends</title>
+<meta name="description" content="How xkcd 3338 became a 15-minute animated short: the storyboard, the puppets, the score, and everything that went wrong.">
+<meta property="og:title" content="How to make a comic move">
+<meta property="og:description" content="The storyboard, the puppets, the score and the mistakes behind Internet Friends.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://prince-sharma.github.io/internet-friends-film/media/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="art/bubble-fly.svg" type="image/svg+xml">
+<link rel="preload" href="assets/internet-friends.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="making.css">
+</head>
+<body class="mk">
+<div class="wrap">
+<nav class="top" aria-label="Site"><a href="./">Internet Friends</a><a href="https://github.com/prince-sharma/internet-friends-film">Code on GitHub</a></nav>
+<main>
+<header class="lead">
+  <h1>How to make a comic move</h1>
+  <div>
+    <p>Almost everything on screen in Internet Friends was cut out of <a href="https://xkcd.com/3338/">xkcd 3338</a> by Randall Munroe, given joints, and moved by code. No image generator was used, and no sound was sampled.</p>
+    <p>Prince Sharma directed. Claude, Anthropic's AI, broke down the story, wrote the code that draws and animates it, and composed the score. This page shows the working, including the parts that broke.</p>
+  </div>
+  <dl class="facts">
+    <div><dt>166</dt><dd>comic panels</dd></div><div><dt>122</dt><dd>shots, in 11 chapters</dd></div><div><dt>11,018</dt><dd>shapes of ink that spell the words</dd></div><div><dt>22,080</dt><dd>frames</dd></div><div><dt>9</dt><dd>sound tracks</dd></div>
+  </dl>
+</header>
+
+<section id="story">
+  <h2>Read it as a film before drawing anything</h2>
+  <p>The comic is one tall page. Before anything moved, it was read as a script: what changes in each part, and what should you feel when it does? One answer held the film together. The person hardly changes. The space between people does. First it is bubbles, then a neighbourhood, a planet, a few giant hubs, and finally static.</p>
+  <p>So the film keeps one figure and one dashed line, and lets everything around them change. It also protects the things the comic plants early and picks up much later.</p>
+  <ul class="plant">
+    <li><b>Where do you live?</b><span>Children ask it in chapter 2 and adults ask it again in chapter 11. The framing is the same both times.</span></li>
+    <li><b>Fireflies</b><span>One line near the start, with one high note under it. They come back at the end, and so does the note.</span></li>
+    <li><b>Birch trees</b><span>First something two people love together, then something a machine offers more of, then the real trees at the edge of the last field.</span></li>
+    <li><b>The web of trust</b><span>A nerdy aside in chapters 3 and 5. It turns out to be the way home in chapter 10.</span></li>
+    <li><b>The desk</b><span>It keeps returning between adventures. The last two times, nobody is sitting at it.</span></li>
+  </ul>
+</section>
+
+<section id="storyboard">
+  <h2>The storyboard, all 122 shots</h2>
+  <p>This is the plan the film was built from, with the finished frames dropped in. The line is the film's loudness from start to end. Pick a chapter, or touch the line anywhere.</p>
+  <svg class="wave" id="wave" viewBox="0 0 920 120" preserveAspectRatio="none" role="slider" tabindex="0" aria-label="Position in the film" aria-valuemin="0" aria-valuemax="920" aria-valuenow="0"></svg>
+  <ul class="chs" id="chs"></ul>
+  <p id="chn" style="max-width:44em;margin-bottom:1.6em"></p>
+  <div class="shot" id="shot" aria-live="polite">
+    <img id="s-img" src="frames/1.01.webp" width="960" height="540" alt="">
+    <div><h3 id="s-h"></h3><dl id="s-d"></dl><div class="nav"><button class="btn s" id="s-p" type="button">Back</button><button class="btn s" id="s-n" type="button">Next shot</button><a id="s-w" href="./#film">Watch from here</a></div></div>
+  </div>
+  <div class="cells" id="cells"></div>
+</section>
+
+<section id="puppets">
+  <h2>Turn a drawing into a puppet</h2>
+  <p>Each panel is traced from the published image so that every bump in the line survives. A program then finds the heads, walks along the ink from each one, and works out where the neck, hips, elbows and knees must be. After that, an arm can lift without being redrawn: the original ink bends around the joint.</p>
+  <p>Letters are separate shapes too, stored in the order they were written. That is how the words write themselves.</p>
+  <figure class="w">
+    <div class="pup"><canvas id="pup" width="1280" height="720" role="img" aria-label="A shot from chapter 4, drawn live. A girl floats upside down and explains Turkish delight to her friends."></canvas>
+      <div class="bar"><div class="seg" id="seg"><button type="button" data-v="0">The panel</button><button type="button" data-v="1">The bones</button><button type="button" data-v="2" aria-pressed="true">The film</button></div><button class="btn s" id="pp" type="button">Pause</button><input type="range" id="pt" min="0" max="1" step="0.001" value="0" aria-label="Time in the shot"></div></div>
+    <figcaption>This is not a video. Your browser is drawing shot 4.10 with the film's own code. Drag to scrub through it.</figcaption>
+  </figure>
+  <h3>How they act</h3>
+  <p>Drawings change 12 times a second while the camera moves at 24, the way hand-drawn films have long been shot. Whoever is speaking leans and gestures. Listeners turn toward them, and settle a moment later. Grey figures, the ones who are not people, hold perfectly still between poses. You may not notice, but it should feel wrong.</p>
+</section>
+
+<section id="reading">
+  <h2>Give people time to read</h2>
+  <p>Nobody speaks aloud, so reading speed sets the pace of everything. The length of each shot comes from its word count, at 3.4 words a second plus a beat to look at the drawing. The first plan used 2.9 and ran for 17 minutes. Reading a little faster brought the film to 15:20 without cutting a line.</p>
+  <p>The camera follows one rule: a line or a person is either wholly in the frame or wholly out of it. Nothing you are reading gets sliced by the edge.</p>
+</section>
+
+<section id="cuts">
+  <h2>Change places without a page turn</h2>
+  <p>A slideshow moves from panel to panel. A film should move through them. So the comic's own shapes do the travelling: a bubble grows until you are inside it, or ink floods in and becomes a dark room.</p>
+  <figure class="w"><div class="cut"><img src="cuts/a0.webp" alt="He waits outside a group in his small bubble"><img src="cuts/a1.webp" alt="They let him in"><img src="cuts/a2.webp" alt="His bubble swells and a new scene shows inside it"><img src="cuts/a3.webp" alt="The new scene fills the frame"><img src="cuts/a4.webp" alt="He looks around his new home"></div><figcaption>Chapter 3 into 4. The forum opens out of his own bubble.</figcaption></figure>
+  <figure class="w"><div class="cut"><img src="cuts/b0.webp" alt="The child at the computer"><img src="cuts/b1.webp" alt="Welcome!"><img src="cuts/b2.webp" alt="Ink floods in from the edges"><img src="cuts/b3.webp" alt="Only the monitor is left, glowing in the dark"><img src="cuts/b4.webp" alt="The camera pushes toward the screen"></div><figcaption>Going online. The ink closes in, the room is gone, and only the screen is left.</figcaption></figure>
+</section>
+
+<section id="render">
+  <h2>Ask for any frame, get the same frame</h2>
+  <p>The film has no timeline file and no keyframes to nudge. There is one function. Give it a time and it draws that moment, with nothing remembered from the moment before.</p>
+<pre>frame(n) = draw(n / 24)</pre>
+  <p>That makes every render identical, lets seven copies work on different stretches at once, and means one line of the storyboard can be retimed without breaking its neighbours. The whole film takes roughly ten minutes to render in 1080p on a laptop. Small rough copies are much quicker, which is how most mistakes were caught.</p>
+</section>
+
+<section id="sound">
+  <h2>One tune, nine tracks</h2>
+  <p>The score has a single theme: a rising fifth, a small step down, and home. It starts on a lone piano and changes hands for 15 minutes, to a celesta, then an organ, then strings. It is left unfinished when someone is left alone. In chapter 10, each friend who arrives brings one note of it.</p>
+  <p>Every sound is synthesised, including the modem. Each written line gets a pencil on paper, timed to within a few thousandths of a second of the first letter, and each speaker gets a small wordless murmur. Here are the nine tracks for 25 seconds of chapter 10, as the islands link up. Take it apart.</p>
+  <div style="margin-top:1.6em;display:flex;gap:18px;align-items:center;flex-wrap:wrap"><button class="btn s" id="mp" type="button">Play all nine</button><span id="ms" role="status"></span></div>
+  <div class="mix" id="mix"></div>
+</section>
+
+<section id="hand">
+  <h2>The handwriting on this site</h2>
+  <p>The letters you are reading in the headings are from the comic too. 80 of its lines were typed out and matched, stroke by stroke, to the traced ink. The cleanest letters became a font, with up to three versions of each, so that a double letter never looks stamped. The 1, 4 and 7 are newly drawn, and the 9 is a 6 turned upside down. Try it.</p>
+  <input class="type" value="Mom, can I go online?" maxlength="60" aria-label="Type something in the comic's handwriting" spellcheck="false">
+</section>
+
+<section id="wrong">
+  <h2>What went wrong</h2>
+  <ul class="wrong">
+    <li><h3>Bubbles turned into snail shells</h3><p>Panels cut most bubbles off at the edge, so the missing part of each wall had to be drawn. The first attempt joined the ends in a spiral. Now each wall is closed with a curve fitted to the ink that is there.</p></li>
+    <li><h3>The internet was written backwards</h3><p>To fill a wide screen, chapter 5's crowded map was mirrored at the sides. So was all its writing. A stretch of map with no words in it fills the gap now.</p></li>
+    <li><h3>The static gave you a headache</h3><p>It redrew itself eight times a second, too strongly. It still moves, by less than half a pixel.</p></li>
+    <li><h3>The pencil was louder than the piano</h3><p>The writing sound came out seven decibels too loud, for the whole film. Measuring it against the first test minute caught it.</p></li>
+    <li><h3>The friends lost their hats</h3><p>In the very last shot, the six friends had been traced so harshly that hair and hats came out in pieces. It was only spotted while making this website, and the film was rendered again.</p></li>
+  </ul>
+</section>
+
+<section id="still">
+  <h2>What is still wrong</h2>
+  <p>Some movement wobbles where it should have weight. Some transitions feel like tricks. The lettering and its pencil sound need work. And the music has a particular problem: Claude can measure sound but cannot hear it. The levels, the timing and the silences were all checked by numbers. Whether it moves you was not.</p>
+  <p>That is why this is version 1, and why there are <a href="./#help">three empty chairs</a>.</p>
+</section>
+
+<section id="files">
+  <h2>Take the files</h2>
+  <table class="files"><tbody>
+    <tr><td><a href="files/production_book.html">Production book</a></td><td>The breakdown, every panel and shot, the style guide, and the music and sound plan, on one page.</td></tr>
+    <tr><td><a href="files/shot_list.csv" download>Shot list</a> (CSV)</td><td>Time, framing, camera, acting and sound for all 122 shots.</td></tr>
+    <tr><td><a href="files/cue_sheet.csv" download>Cue sheet</a> (CSV)</td><td>Every music, sound and dialogue cue with its time and bar number.</td></tr>
+    <tr><td><a href="files/storyboard.json" download>Storyboard</a> (JSON)</td><td>The same plan as data. The film is generated from this file.</td></tr>
+    <tr><td><a href="https://github.com/prince-sharma/internet-friends-film/blob/main/project/story/storyboard.py">storyboard.py</a></td><td>Where the story is written and timed. Start here if you want to change it.</td></tr>
+    <tr><td><a href="https://github.com/prince-sharma/internet-friends-film/tree/main/project/src">The animation engine</a></td><td>Puppets, camera, worlds and transitions, in plain JavaScript.</td></tr>
+    <tr><td><a href="https://github.com/prince-sharma/internet-friends-film/blob/main/project/audio/film_score.py">film_score.py</a></td><td>The whole score and every sound effect, as code.</td></tr>
+    <tr><td><a href="https://github.com/prince-sharma/internet-friends-film/releases/latest">The film in 1080p</a></td><td>786 MB. Share it freely, not for money, and keep the credit.</td></tr>
+  </tbody></table>
+</section>
+</main>
+</div>
+<footer class="end"><div class="wrap">
+  <p class="hand">This is version 1. <a href="./#next">See what comes next</a>, or <a href="./#film">watch the film</a>.</p>
+  <p>Adapted from <a href="https://xkcd.com/3338/">xkcd 3338, "Internet Friends"</a>, by Randall Munroe, under <a href="https://creativecommons.org/licenses/by-nc/2.5/">CC BY-NC 2.5</a>. Unofficial and non-commercial.</p>
+</div></footer>
+<script src="engine/engine.js" defer></script><script src="engine/poc.js" defer></script><script src="engine/film.js" defer></script><script src="engine/specials.js" defer></script><script src="engine/director.js" defer></script><script src="making.js" defer></script>
+</body></html>

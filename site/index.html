@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Internet Friends: an animated short made from a comic</title>
+<meta name="description" content="A 15-minute hand-drawn film adapted from xkcd 3338 by Randall Munroe: one person online, from a childhood dial-up to now. Version 1 of an ongoing project.">
+<meta property="og:title" content="Internet Friends">
+<meta property="og:description" content="A 15-minute animated short made from an xkcd comic. Mom, can I go online?">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://prince-sharma.github.io/internet-friends-film/">
+<meta property="og:image" content="https://prince-sharma.github.io/internet-friends-film/media/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="art/bubble-fly.svg" type="image/svg+xml">
+<link rel="preload" href="assets/internet-friends.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#film">Skip to the film</a>
+<main id="top">
+
+<header class="hero">
+  <div>
+    <h1>Internet Friends</h1>
+    <p class="sub">An animated short film, made from a comic.</p>
+  </div>
+  <div class="stage"><canvas id="live" width="1280" height="720" role="img" aria-label="A child stands behind a desk with an old computer and asks: Mom, can I go online?"></canvas></div>
+  <div class="do"><button class="btn" id="go" type="button">Go online</button><a href="#film">Just show me the film</a></div>
+</header>
+
+<section class="comic" id="comic">
+  <div class="wrap up">
+    <div class="in" data-way="r">
+      <h2>First, there was a comic.</h2>
+      <p>xkcd 3338, by Randall Munroe, follows one person online from childhood to now. This is a little of it.</p>
+    </div>
+    <div class="strip">
+      <figure class="p1" data-way="r"><img src="panels/1.1.webp" width="472" height="373" alt="A child by a computer: Mom, can I go online? A voice from another room: Okay, but only for a little bit. I need the phone soon."></figure>
+      <figure class="p2"><img src="panels/3.2.webp" width="357" height="371" alt="The child floats through white space in a bubble, leaving a looping dotted line. Wheee!"></figure>
+      <figure class="p3" data-way="r"><img src="panels/4.1.webp" width="358" height="439" alt="Three people in a bubble ask each other where they live. Virginia. California."></figure>
+      <figure class="p4"><img src="panels/14.2.webp" width="357" height="440" loading="lazy" alt="A friend floats off, waving, because it is bedtime where she is. Goodnight!"></figure>
+      <figure class="p5"><img src="panels/18.1.webp" width="1480" height="430" loading="lazy" alt="Seen from far above, all the small groups have become a whole planet of islands joined by threads."></figure>
+      <figure class="p6" data-way="r"><img src="panels/27.5.webp" width="430" height="378" loading="lazy" alt="One person faces dozens of identical grey smiling figures, all saying hi."></figure>
+      <figure class="p7"><img src="panels/36.3.webp" width="357" height="376" loading="lazy" alt="A tiny figure lost in a field of grey static: I miss my friends."></figure>
+    </div>
+    <div class="out" data-way="l">
+      <p>There is much more, and how it ends is worth finding for yourself.</p>
+      <a class="btn" href="https://xkcd.com/3338/">Read the whole comic</a>
+    </div>
+  </div>
+</section>
+
+<section class="film" id="film">
+  <div class="wrap up">
+    <h2 data-way="t">Then it started moving.</h2>
+    <div class="crt">
+      <video id="movie" controls preload="none" playsinline poster="media/poster.webp" src="media/internet-friends-720p.mp4" aria-label="Internet Friends, the full film, 15 minutes 20 seconds. All dialogue is written on screen."></video>
+      <button class="btn play" id="play" type="button">Play the film</button>
+      <div class="keys" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="foot" aria-hidden="true" data-way="b"></div>
+    <div class="under">
+      <p>15 minutes, 20 seconds. No voices, so turn the sound on and read along.</p>
+      <p class="links"><a href="making-of.html">See how it was made</a><a href="https://github.com/prince-sharma/internet-friends-film/releases/latest">Download it in 1080p</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="next" id="next">
+  <div class="wrap up">
+    <div class="in" data-way="r">
+      <h2>This is version 1.</h2>
+      <p>It's an ongoing project. Here is what I want to do next.</p>
+    </div>
+    <ul class="todos">
+      <li class="todo"><div class="bub" data-way="c"><img class="ring" src="art/ring-a.svg" alt=""><img class="fig" src="art/wave.svg" alt=""></div>
+        <div><h3><i class="box"></i>Make a shorter one</h3><p>3 to 5 minutes, with the story and the meaning of the comic still intact.</p></div></li>
+      <li class="todo"><div class="bub" data-way="c"><img class="ring" src="art/ring-b.svg" alt=""><img class="fig" src="art/tumble.svg" alt=""></div>
+        <div><h3><i class="box"></i>Fix the wobble</h3><p>Steadier animation, and transitions that feel more real.</p></div></li>
+      <li class="todo"><div class="bub" data-way="c"><img class="ring" src="art/ring-a.svg" alt=""><img class="fig" src="art/crash.svg" alt=""></div>
+        <div><h3><i class="box"></i>Fix the words as they appear</h3><p>Better text rendering, and a better sound to go with it.</p></div></li>
+      <li class="todo"><div class="bub" data-way="c"><img class="ring" src="art/ring-b.svg" alt=""><img class="fig" src="art/desk.svg" alt=""></div>
+        <div><h3><i class="box"></i>Make the sound something you feel</h3><p>Rework the background sound and effects so the whole film is more emotional, and more of a pleasure to listen to.</p></div></li>
+      <li class="todo"><div class="bub" data-way="c"><img class="ring" src="art/ring-a.svg" alt=""><img class="fig" src="art/talk.svg" alt=""></div>
+        <div><h3><i class="box"></i>Give them voices</h3><p>Try Sarvam's voice API for emotional, human dialogue. Will that work?</p>
+        <details><summary>Probably, with some work</summary><div><p>Its newest speech model lists more than 200 voices, including a few made for children, in English and ten Indian languages.</p><p>The catch: there is one dial for expressiveness, and no documented way to ask for a mood line by line. So cast one voice per character, record each line several ways, and keep the best take.</p><p>English comes as Indian English only. That may suit the Indian version below even better than this one. (<a href="https://docs.sarvam.ai/api/getting-started/models/bulbul">Sarvam's docs</a>)</p></div></details></div></li>
+      <li class="todo"><div class="bub" data-way="c"><img class="ring" src="art/ring-b.svg" alt=""><img class="fig" src="art/bubble-fly.svg" alt=""></div>
+        <div><h3><i class="box"></i>Build the long version as a website</h3><p>Tell the whole story as you scroll, the way <a href="https://neal.fun/deep-sea/">The Deep Sea</a> does, but for this comic. What should you be able to touch?</p>
+        <details><summary>First ideas</summary><div><p>Steer your own bubble, and get flicked out of a group.</p><p>Open the word faucet, then try to close it.</p><p>Find the real people hidden in the static.</p><p>Vouch for a friend, and watch the net grow around you both.</p></div></details></div></li>
+      <li class="todo"><div class="bub" data-way="c"><img class="ring" src="art/ring-a.svg" alt=""><img class="fig" src="art/where.svg" alt=""></div>
+        <div><h3><i class="box"></i>Let people add their own story</h3><p>Tell us your earliest internet memory and get it back as a comic in this style. Or something else that's just as fun. This one needs a creative person to brainstorm with.</p>
+        <details><summary>First ideas</summary><div><p>Three questions, three panels: what did the room look like, who did you talk to, and what was your screen name?</p><p>A map where every memory is a bubble, and the ones that sound alike drift together.</p></div></details></div></li>
+    </ul>
+
+    <div class="stretch in" data-way="r"><h2>And two big ones.</h2><p>Each needs its own story and its own storyboard before anyone draws a line.</p></div>
+    <ul class="todos">
+      <li class="todo big"><div class="bub" data-way="c"><img class="ring" src="art/ring-b.svg" alt=""><img class="fig" src="art/pair.svg" alt=""></div>
+        <div><h3><i class="box"></i>An Indian version</h3><p>One that many more people here will see themselves in, with its own storyboard and its own jokes.</p>
+        <details><summary>First ideas</summary><div><p>Cyber cafes, paid by the half hour. The family computer under its cloth cover. ASL? Orkut testimonials. Missed calls as a language. Then cheap data, all at once, and a hundred good morning pictures before breakfast.</p></div></details></div></li>
+      <li class="todo big"><div class="bub" data-way="c"><img class="ring" src="art/ring-a.svg" alt=""><img class="fig" src="art/laptop.svg" alt=""></div>
+        <div><h3><i class="box"></i>My own version</h3><p>When did I first use a computer, and the internet? How has that changed since? And what have LLMs done to it?</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="help" id="help">
+  <div class="wrap up">
+    <div class="in" data-way="r">
+      <h2>Three empty chairs.</h2>
+      <p>I need people to think this up with, and then build it. If one of these is yours, sit down.</p>
+    </div>
+    <div class="chairs">
+      <a href="https://github.com/prince-sharma/internet-friends-film/issues/new?title=I%20can%20help%20with%20design&body=Hi!%20Here%27s%20a%20bit%20about%20me%2C%20and%20what%20I%27d%20like%20to%20work%20on%3A%0A%0A"><img src="art/chair-a.svg" alt=""><b>Design</b><span>Drawing, motion, and the feel of the website.</span></a>
+      <a href="https://github.com/prince-sharma/internet-friends-film/issues/new?title=I%20can%20help%20with%20music%20and%20sound&body=Hi!%20Here%27s%20a%20bit%20about%20me%2C%20and%20what%20I%27d%20like%20to%20work%20on%3A%0A%0A"><img src="art/chair-b.svg" alt="" data-way="t"><b>Music</b><span>A score and sounds that make people feel something.</span></a>
+      <a href="https://github.com/prince-sharma/internet-friends-film/issues/new?title=I%20can%20help%20with%20ideas%20and%20story&body=Hi!%20Here%27s%20a%20bit%20about%20me%2C%20and%20what%20I%27d%20like%20to%20work%20on%3A%0A%0A"><img src="art/chair-a.svg" alt=""><b>Ideas</b><span>Someone creative to brainstorm the story, the jokes and the odd bits.</span></a>
+    </div>
+    <p class="note">Each chair opens a public note on GitHub, so you'll need an account there.</p>
+  </div>
+</section>
+
+<footer class="night" id="night">
+  <i class="fly" style="left:14%;top:52%"></i><i class="fly" style="left:71%;top:60%;animation-delay:2.4s"></i><i class="fly" style="left:43%;top:66%;animation-delay:4.1s"></i><i class="fly" style="left:86%;top:47%;animation-delay:5.3s"></i>
+  <h2 data-way="t">Goodnight, internet friends.</h2>
+  <p>The comic is <a href="https://xkcd.com/3338/">xkcd 3338</a> by Randall Munroe, shared under <a href="https://creativecommons.org/licenses/by-nc/2.5/">CC BY-NC 2.5</a>. The film and this page are an unofficial adaptation by <a href="https://github.com/prince-sharma">Prince Sharma</a>, made with Claude. Share it freely, never for money, and keep this credit.</p>
+  <p><a href="making-of.html">How it was made</a> &nbsp; <a href="https://github.com/prince-sharma/internet-friends-film">Everything on GitHub</a></p>
+</footer>
+</main>
+<script src="engine/engine.js" defer></script><script src="engine/poc.js" defer></script><script src="app.js" defer></script>
+</body>
+</html>

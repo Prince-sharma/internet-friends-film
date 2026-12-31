@@ -1,0 +1,4940 @@
+{
+ "bpm": 72,
+ "chapters": [
+  {
+   "id": "1",
+   "title": "A room with a computer in it",
+   "idea": "A child asks to go online. The house, the desk, the phone line, then a rectangle of light.",
+   "turn": "nostalgia",
+   "mvt": "I. Little Bit",
+   "t0": 0,
+   "t1": 24.6
+  },
+  {
+   "id": "2",
+   "title": "People, everywhere",
+   "idea": "Tiny rooms full of strangers. Where do you live? Does Virginia have fireflies? Then the first small rejection, and he keeps going.",
+   "turn": "discovery",
+   "mvt": "II. Hi! Hi!",
+   "t0": 24.6,
+   "t1": 86.6667
+  },
+  {
+   "id": "3",
+   "title": "The neighbourhood",
+   "idea": "The map gets bigger and sillier. Pop-ups, file trades, public keys, clubhouse rules. He learns how to be let in.",
+   "turn": "play",
+   "mvt": "II. Hi! Hi! (variation)",
+   "t0": 86.6667,
+   "t1": 140.0
+  },
+  {
+   "id": "4",
+   "title": "The place we mostly hang out",
+   "idea": "A small forum. Narnia, Turkish delight, a well-made tag system, and one person who gets it. Goodnight.",
+   "turn": "belonging",
+   "mvt": "III. Goodnight",
+   "t0": 140.0,
+   "t1": 250.0
+  },
+  {
+   "id": "5",
+   "title": "Never talked to anyone about this",
+   "idea": "The network thickens around them while their conversations get quieter and closer. It is suddenly 2:30 in the morning.",
+   "turn": "intimacy",
+   "mvt": "III. Goodnight (deepening)",
+   "t0": 250.0,
+   "t1": 333.3333
+  },
+  {
+   "id": "6",
+   "title": "Birch trees",
+   "idea": "They meet. Two bubbles become one. Far below them the archipelago has become a planet.",
+   "turn": "love, awe",
+   "mvt": "IV. Birches / the planet",
+   "t0": 333.3333,
+   "t1": 380.0
+  },
+  {
+   "id": "7",
+   "title": "Walled gardens",
+   "idea": "Rabbit holes sink, platforms rise like waves, and the old forum grows a cobweb.",
+   "turn": "unease",
+   "mvt": "V. Platforms",
+   "t0": 380.0,
+   "t1": 513.3333
+  },
+  {
+   "id": "8",
+   "title": "The word faucet",
+   "idea": "A million new voices, and none of them there. Writing was a receipt for thought. What are we even doing here?",
+   "turn": "estrangement",
+   "mvt": "VI. Faucet",
+   "t0": 513.3333,
+   "t1": 660.0
+  },
+  {
+   "id": "9",
+   "title": "I miss my friends",
+   "idea": "A kind face offers him Turkish delight. He finally answers.",
+   "turn": "loneliness, refusal",
+   "mvt": "VII. Static",
+   "t0": 660.0,
+   "t1": 726.6667
+  },
+  {
+   "id": "10",
+   "title": "A net",
+   "idea": "He goes back. People were still there. They find a way to know who is real, by trusting each other.",
+   "turn": "repair",
+   "mvt": "VIII. Trust",
+   "t0": 726.6667,
+   "t1": 840.0
+  },
+  {
+   "id": "11",
+   "title": "Ooh, jealous",
+   "idea": "Where do you live? The same questions, now asked by grown-ups who have learned to turn up. Two empty chairs. A car. The sky.",
+   "turn": "human connection",
+   "mvt": "IX. Goodnight, internet friends",
+   "t0": 840.0,
+   "t1": 920.0
+  }
+ ],
+ "shots": [
+  {
+   "ch": "1",
+   "panels": [
+    [
+     "1.1",
+     "A child stands behind the desk and asks Mom to go online. Okay, but only for a little bit; she needs the phone."
+    ]
+   ],
+   "words": 0,
+   "cam": "hold",
+   "note": "Wide, one white room. No panel border: the paper is the room.",
+   "act": "Weight shift before he speaks, look up toward Mom off screen, small hop at \"okay\".",
+   "out": "pose",
+   "snd": "Tape air, felt piano motif, pencil on each word",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": [
+    0,
+    7.2
+   ],
+   "id": "1.01",
+   "t0": 0,
+   "t1": 7.2,
+   "rects": [
+    [
+     0,
+     0,
+     472,
+     373
+    ]
+   ],
+   "slots": [
+    7.2
+   ]
+  },
+  {
+   "ch": "1",
+   "panels": [
+    [
+     "1.2",
+     "He sits down at the computer."
+    ],
+    [
+     "1.3",
+     "He logs on to an online service."
+    ]
+   ],
+   "words": 0,
+   "cam": "push",
+   "note": "Slow push while he crosses behind the desk.",
+   "act": "Walk on twos, climbs the chair, settles, leans in.",
+   "out": "cut",
+   "snd": "Footsteps, chair scrape, keys",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": [
+    7.2,
+    10.15
+   ],
+   "id": "1.02",
+   "t0": 7.2,
+   "t1": 10.15,
+   "rects": [
+    [
+     489,
+     0,
+     319,
+     373
+    ],
+    [
+     824,
+     0,
+     319,
+     373
+    ]
+   ],
+   "slots": [
+    1.475,
+    1.475
+   ]
+  },
+  {
+   "ch": "1",
+   "panels": [
+    [
+     "1.4",
+     "The modem shouts. A voice welcomes him."
+    ]
+   ],
+   "words": 0,
+   "cam": "hold",
+   "note": "Tilt up just enough to give the noise the whole ceiling.",
+   "act": "Head tips back at the screech, then forward at the welcome.",
+   "out": "ink",
+   "snd": "Modem, written from scratch; music holds its breath",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": [
+    10.15,
+    13.35
+   ],
+   "id": "1.03",
+   "t0": 10.15,
+   "t1": 13.35,
+   "rects": [
+    [
+     1160,
+     0,
+     320,
+     373
+    ]
+   ],
+   "slots": [
+    3.2
+   ]
+  },
+  {
+   "ch": "1",
+   "panels": [
+    [
+     "2.1",
+     "The room goes dark; only the monitor is lit."
+    ],
+    [
+     "2.2",
+     "Closer."
+    ],
+    [
+     "2.3",
+     "Closer."
+    ],
+    [
+     "2.4",
+     "The screen is wider than the frame."
+    ]
+   ],
+   "words": 0,
+   "cam": "push",
+   "note": "One unbroken dolly. Four panels become a single move into the light.",
+   "act": "None. The camera is the child.",
+   "out": "white",
+   "snd": "Mains hum, warm synth swell, sub",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": [
+    13.35,
+    18.33
+   ],
+   "id": "1.04",
+   "t0": 13.35,
+   "t1": 18.33,
+   "rects": [
+    [
+     0,
+     390,
+     358,
+     371
+    ],
+    [
+     374,
+     390,
+     357,
+     371
+    ],
+    [
+     748,
+     390,
+     357,
+     371
+    ],
+    [
+     1122,
+     390,
+     358,
+     371
+    ]
+   ],
+   "slots": [
+    1.245,
+    1.245,
+    1.245,
+    1.245
+   ]
+  },
+  {
+   "ch": "1",
+   "panels": [
+    [
+     "3.1",
+     "He is a small figure in a bubble, in an endless white."
+    ],
+    [
+     "3.2",
+     "He loops the loop. \"Wheee!\""
+    ]
+   ],
+   "words": 0,
+   "cam": "path",
+   "note": "Match: white screen to white world. Camera lags him, then catches up.",
+   "act": "Tumble with overlap in the limbs, bubble squashes into the turn.",
+   "out": "pose",
+   "snd": "Bubble pop, marimba and pizzicato, air rushing by speed",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": [
+    18.33,
+    24.6
+   ],
+   "id": "1.05",
+   "t0": 18.33,
+   "t1": 24.6,
+   "rects": [
+    [
+     0,
+     778,
+     358,
+     372
+    ],
+    [
+     374,
+     778,
+     357,
+     372
+    ]
+   ],
+   "slots": [
+    2.5852,
+    3.6848
+   ],
+   "last": true
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "3.3",
+     "A bigger bubble with a crowd inside drifts into view."
+    ]
+   ],
+   "words": 0,
+   "cam": "pull",
+   "note": "Drift wide until the crowd is the biggest thing in the world.",
+   "act": "They notice him one by one.",
+   "out": "pose",
+   "snd": "Room-of-people murmur made of soft pops",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": [
+    24.6,
+    26.6667
+   ],
+   "id": "2.01",
+   "t0": 24.6,
+   "t1": 26.6667,
+   "rects": [
+    [
+     748,
+     778,
+     357,
+     372
+    ]
+   ],
+   "slots": [
+    2.0667
+   ]
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "3.4",
+     "He pokes in. They ask his age, sex and location. He has to ask what that means."
+    ]
+   ],
+   "words": 10,
+   "cam": "push",
+   "note": "Bubble walls merge as he leans in.",
+   "act": "He presses the wall, it gives; heads turn in sequence.",
+   "out": "thru",
+   "snd": "Bubble-on-bubble squeak, blips",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "2.02",
+   "t0": 26.6667,
+   "t1": 30.4167,
+   "rects": [
+    [
+     1122,
+     778,
+     358,
+     372
+    ]
+   ],
+   "slots": [
+    3.75
+   ]
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "4.1",
+     "Location: where do you live? Virginia. You? California."
+    ]
+   ],
+   "words": 11,
+   "cam": "push",
+   "note": "Inside now. Three figures.",
+   "act": "Little bounces on each answer.",
+   "out": "pose",
+   "snd": "Celesta answers each place name",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "2.03",
+   "t0": 30.4167,
+   "t1": 34.5834,
+   "rects": [
+    [
+     0,
+     1167,
+     358,
+     439
+    ]
+   ],
+   "slots": [
+    4.1667
+   ]
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "4.2",
+     "What is California like? Sunny. Does Virginia have fireflies? Yes. \"Ooh, jealous!\""
+    ]
+   ],
+   "words": 16,
+   "cam": "push",
+   "note": "FIRST PLANT of the ending: hold one beat longer than the joke needs.",
+   "act": "He sits up, proud of the fireflies.",
+   "out": "pose",
+   "snd": "A single firefly note, high; returns in the last scene",
+   "extra": 1.2,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "2.04",
+   "t0": 34.5834,
+   "t1": 41.2501,
+   "rects": [
+    [
+     374,
+     1167,
+     357,
+     439
+    ]
+   ],
+   "slots": [
+    6.6667
+   ]
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "4.3",
+     "How old are you? 11. She realises he is a baby."
+    ]
+   ],
+   "words": 11,
+   "cam": "hold",
+   "note": "Lower angle, she is taller than she was.",
+   "act": "She looms; he shrinks a head-height.",
+   "out": "pose",
+   "snd": "Marimba slips a semitone",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "2.05",
+   "t0": 41.2501,
+   "t1": 45.4168,
+   "rects": [
+    [
+     748,
+     1167,
+     357,
+     439
+    ]
+   ],
+   "slots": [
+    4.1667
+   ]
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "4.4",
+     "The bubble grows a hand and flicks him out. \"Shoo.\""
+    ]
+   ],
+   "words": 1,
+   "cam": "pull",
+   "note": "Sudden wide. Comedy distance.",
+   "act": "Anticipation on the hand, flick on ones.",
+   "out": "cut",
+   "snd": "Flick, slide whistle on low strings, silence for one beat",
+   "extra": 1.2,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "2.06",
+   "t0": 45.4168,
+   "t1": 48.3335,
+   "rects": [
+    [
+     1122,
+     1167,
+     358,
+     439
+    ]
+   ],
+   "slots": [
+    2.9167
+   ]
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "5.1",
+     "A friendly hello meets a stranger yelling about chemtrails. Never mind."
+    ]
+   ],
+   "words": 8,
+   "cam": "drift",
+   "note": "Follow the dotted line; the line is his path through the film.",
+   "act": "He back-pedals.",
+   "out": "pose",
+   "snd": "Pop, wrong pop",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "2.07",
+   "t0": 48.3335,
+   "t1": 51.6668,
+   "rects": [
+    [
+     0,
+     1623,
+     358,
+     439
+    ]
+   ],
+   "slots": [
+    3.3333
+   ]
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "5.2",
+     "Someone shows him a space picture. Can he save it? Sure!"
+    ]
+   ],
+   "words": 11,
+   "cam": "push",
+   "note": "Lean toward the picture.",
+   "act": "He leans until the bubble bulges.",
+   "out": "pose",
+   "snd": "Glass bells for the galaxy",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "2.08",
+   "t0": 51.6668,
+   "t1": 55.8335,
+   "rects": [
+    [
+     374,
+     1623,
+     357,
+     439
+    ]
+   ],
+   "slots": [
+    4.1667
+   ]
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "5.3",
+     "A folder tree: Pictures, Pretty, Space."
+    ]
+   ],
+   "words": 3,
+   "cam": "hold",
+   "note": "The interface as architecture, seen from the front.",
+   "act": "Cursor hesitates between folders, then files it.",
+   "out": "pose",
+   "snd": "Two mouse clicks",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "2.09",
+   "t0": 55.8335,
+   "t1": 57.5002,
+   "rects": [
+    [
+     748,
+     1623,
+     357,
+     250
+    ]
+   ],
+   "slots": [
+    1.6667
+   ]
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "5a",
+     "At the desk: leaning in."
+    ],
+    [
+     "5b",
+     "The bubble version of him, reading."
+    ],
+    [
+     "5c",
+     "The bubble version of him, back out in the world."
+    ]
+   ],
+   "words": 0,
+   "cam": "hold",
+   "note": "Body and bubble share one framing. He is in two places.",
+   "act": "Same tilt of the head in both.",
+   "out": "pose",
+   "snd": "Room tone under the score",
+   "extra": 0,
+   "dur": 2.5,
+   "path": null,
+   "poc": null,
+   "id": "2.10",
+   "t0": 57.5002,
+   "t1": 60.0002,
+   "rects": [
+    [
+     814,
+     1880,
+     222,
+     182
+    ],
+    [
+     665,
+     1885,
+     145,
+     147
+    ],
+    [
+     1038,
+     1885,
+     145,
+     147
+    ]
+   ],
+   "slots": [
+    0.8333,
+    0.8333,
+    0.8333
+   ]
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "5.4",
+     "Someone else shows him a game. Neat!"
+    ]
+   ],
+   "words": 6,
+   "cam": "push",
+   "note": "Same framing as the space picture: a rhyme.",
+   "act": "He grabs the bubble wall to see.",
+   "out": "pose",
+   "snd": "Four-note chiptune fragment, original",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "2.11",
+   "t0": 60.0002,
+   "t1": 62.5002,
+   "rects": [
+    [
+     1122,
+     1623,
+     358,
+     439
+    ]
+   ],
+   "slots": [
+    2.5
+   ]
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "6.1",
+     "A girl cannot believe he has not seen Sailor Moon."
+    ]
+   ],
+   "words": 24,
+   "cam": "drift",
+   "note": "Two-bubble shot, centre line between them.",
+   "act": "She vibrates with outrage.",
+   "out": "pose",
+   "snd": "Pizzicato argument, two voices",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "2.12",
+   "t0": 62.5002,
+   "t1": 70.4169,
+   "rects": [
+    [
+     0,
+     2079,
+     358,
+     439
+    ]
+   ],
+   "slots": [
+    7.9167
+   ]
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "6.2",
+     "Someone offers game cheats. He does not want to get in trouble."
+    ]
+   ],
+   "words": 14,
+   "cam": "hold",
+   "note": "The other bubble is a little too close.",
+   "act": "He leans away.",
+   "out": "pose",
+   "snd": "Low pluck",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "2.13",
+   "t0": 70.4169,
+   "t1": 75.4169,
+   "rects": [
+    [
+     374,
+     2079,
+     357,
+     439
+    ]
+   ],
+   "slots": [
+    5.0
+   ]
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "6.3",
+     "Two strangers bellow the same mangled game quote. He is baffled."
+    ]
+   ],
+   "words": 14,
+   "cam": "hold",
+   "note": "Fast ping-pong with the eyes, not the camera.",
+   "act": "Two question marks pop.",
+   "out": "pose",
+   "snd": "Bit-crushed blips",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "2.14",
+   "t0": 75.4169,
+   "t1": 80.4169,
+   "rects": [
+    [
+     748,
+     2079,
+     357,
+     439
+    ]
+   ],
+   "slots": [
+    5.0
+   ]
+  },
+  {
+   "ch": "2",
+   "panels": [
+    [
+     "6.4",
+     "\"Check out this picture!\" It is not a nice picture."
+    ]
+   ],
+   "words": 8,
+   "cam": "push",
+   "note": "Same framing as the first picture; dread on the third time.",
+   "act": "Recoil: whole bubble squashes away.",
+   "out": "thru",
+   "snd": "Glass bells, then a record-stop",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "2.15",
+   "t0": 80.4169,
+   "t1": 86.6667,
+   "rects": [
+    [
+     1122,
+     2079,
+     358,
+     439
+    ]
+   ],
+   "slots": [
+    6.2498
+   ],
+   "last": true
+  },
+  {
+   "ch": "3",
+   "panels": [
+    [
+     "7.1",
+     "The map: clusters, links and running jokes, a landscape of the early web."
+    ]
+   ],
+   "words": 30,
+   "cam": "path",
+   "note": "A long lateral flight along his dotted line. Jokes pass as roadside signs.",
+   "act": "Each cluster wobbles as he goes by; heads turn.",
+   "out": "thru",
+   "snd": "Each joke gets its own tiny toy instrument; no quoted tunes",
+   "extra": 0,
+   "dur": 12.5,
+   "path": [
+    [
+     0,
+     150,
+     2700,
+     300
+    ],
+    [
+     0.35,
+     560,
+     2730,
+     400
+    ],
+    [
+     0.7,
+     1010,
+     2760,
+     400
+    ],
+    [
+     1,
+     1300,
+     2760,
+     340
+    ]
+   ],
+   "poc": null,
+   "id": "3.01",
+   "t0": 86.6667,
+   "t1": 99.1667,
+   "rects": [
+    [
+     0,
+     2535,
+     1480,
+     439
+    ]
+   ],
+   "slots": [
+    12.5
+   ]
+  },
+  {
+   "ch": "3",
+   "panels": [
+    [
+     "8.1",
+     "Pop-ups. No. NO!"
+    ]
+   ],
+   "words": 15,
+   "cam": "push",
+   "note": "Ads crowd in from frame edges.",
+   "act": "He swats.",
+   "out": "pose",
+   "snd": "Pop, pop, slam",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "3.02",
+   "t0": 99.1667,
+   "t1": 104.5834,
+   "rects": [
+    [
+     0,
+     2991,
+     358,
+     497
+    ]
+   ],
+   "slots": [
+    5.4167
+   ]
+  },
+  {
+   "ch": "3",
+   "panels": [
+    [
+     "8.2",
+     "A long, wrong list of songs to trade. He helps himself."
+    ]
+   ],
+   "words": 38,
+   "cam": "push",
+   "note": "Scroll bar moves before the list does.",
+   "act": "A second bubble hands the list over his shoulder.",
+   "out": "pose",
+   "snd": "Disk ticks as a hi-hat pattern",
+   "extra": 0,
+   "dur": 8.5,
+   "path": null,
+   "poc": null,
+   "id": "3.03",
+   "t0": 104.5834,
+   "t1": 112.9167,
+   "rects": [
+    [
+     374,
+     2991,
+     544,
+     497
+    ]
+   ],
+   "slots": [
+    8.3333
+   ]
+  },
+  {
+   "ch": "3",
+   "panels": [
+    [
+     "8.3",
+     "Someone explains public-key encryption. SECOND PLANT."
+    ],
+    [
+     "8a",
+     "\"Cooool.\""
+    ]
+   ],
+   "words": 31,
+   "cam": "push",
+   "note": "Quiet push past him to the paper.",
+   "act": "He floats closer with every sentence.",
+   "out": "pose",
+   "snd": "First chord that sounds like Trust (VIII)",
+   "extra": 0.6,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "3.04",
+   "t0": 112.9167,
+   "t1": 123.75,
+   "rects": [
+    [
+     935,
+     2991,
+     545,
+     497
+    ],
+    [
+     1313,
+     3248,
+     158,
+     229
+    ]
+   ],
+   "slots": [
+    9.7254,
+    1.1079
+   ]
+  },
+  {
+   "ch": "3",
+   "panels": [
+    [
+     "9.1",
+     "Chat rules: he needs an open-source client. Scram."
+    ]
+   ],
+   "words": 22,
+   "cam": "hold",
+   "note": "Bubble edge has become a wall.",
+   "act": "The crowd turns its back in sequence.",
+   "out": "pose",
+   "snd": "Pizzicato stops",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "3.05",
+   "t0": 123.75,
+   "t1": 131.25,
+   "rects": [
+    [
+     0,
+     3504,
+     358,
+     440
+    ]
+   ],
+   "slots": [
+    7.5
+   ]
+  },
+  {
+   "ch": "3",
+   "panels": [
+    [
+     "9.2",
+     "He bounces off the dotted wall."
+    ],
+    [
+     "9a",
+     "At the desk: ???"
+    ]
+   ],
+   "words": 1,
+   "cam": "hold",
+   "note": "Body and bubble again.",
+   "act": "Bounce, tumble; then the same slump at the desk.",
+   "out": "pose",
+   "snd": "Rubber bounce, chair creak",
+   "extra": 0,
+   "dur": 2.9,
+   "path": null,
+   "poc": null,
+   "id": "3.06",
+   "t0": 131.25,
+   "t1": 134.1667,
+   "rects": [
+    [
+     374,
+     3504,
+     264,
+     212
+    ],
+    [
+     374,
+     3732,
+     264,
+     212
+    ]
+   ],
+   "slots": [
+    1.2335,
+    1.6832
+   ]
+  },
+  {
+   "ch": "3",
+   "panels": [
+    [
+     "9.3",
+     "He searches for \"open source\"."
+    ],
+    [
+     "9.4",
+     "Downloading... Installing..."
+    ]
+   ],
+   "words": 5,
+   "cam": "hold",
+   "note": "He is a little taller now; the chair is an office chair.",
+   "act": "Typing on twos, waiting with one knee bobbing.",
+   "out": "pose",
+   "snd": "Keys, long fan note, done-chime",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "3.07",
+   "t0": 134.1667,
+   "t1": 137.5,
+   "rects": [
+    [
+     655,
+     3504,
+     263,
+     440
+    ],
+    [
+     935,
+     3504,
+     264,
+     440
+    ]
+   ],
+   "slots": [
+    1.5752,
+    1.7581
+   ]
+  },
+  {
+   "ch": "3",
+   "panels": [
+    [
+     "9.5",
+     "New bubble. \"Better. Come on in.\""
+    ]
+   ],
+   "words": 4,
+   "cam": "push",
+   "note": "Cross the wall this time. No cut.",
+   "act": "Bubble outline doubles like theirs, then passes through.",
+   "out": "iris",
+   "snd": "Wall sound resolves to the home chord",
+   "extra": 0.6,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "3.08",
+   "t0": 137.5,
+   "t1": 140.0,
+   "rects": [
+    [
+     1215,
+     3504,
+     265,
+     440
+    ]
+   ],
+   "slots": [
+    2.5
+   ],
+   "last": true
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "10.1",
+     "So what is this place?"
+    ]
+   ],
+   "words": 5,
+   "cam": "push",
+   "note": "First warm close interior.",
+   "act": "He looks around, she does not need to.",
+   "out": "pose",
+   "snd": "Felt piano returns, warmer",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "4.01",
+   "t0": 140.0,
+   "t1": 142.5,
+   "rects": [
+    [
+     0,
+     3960,
+     211,
+     440
+    ]
+   ],
+   "slots": [
+    2.5
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "10.2",
+     "It was a school message board, then a fan-fiction hub. Now they mostly hang out."
+    ]
+   ],
+   "words": 29,
+   "cam": "push",
+   "note": "Two-shot; push so slow it is only felt.",
+   "act": "She shrugs on the last line.",
+   "out": "pose",
+   "snd": "Piano and celesta in thirds",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "4.02",
+   "t0": 142.5,
+   "t1": 152.0833,
+   "rects": [
+    [
+     228,
+     3960,
+     503,
+     440
+    ]
+   ],
+   "slots": [
+    9.5833
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "10.3",
+     "Links, warez, inside jokes: a club house full of signs."
+    ]
+   ],
+   "words": 8,
+   "cam": "drift",
+   "note": "Dolly past the signs as if they were shop fronts.",
+   "act": "Bodies drifting at three depths.",
+   "out": "pose",
+   "snd": "Pencil textures",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "4.03",
+   "t0": 152.0833,
+   "t1": 155.4166,
+   "rects": [
+    [
+     748,
+     3960,
+     357,
+     440
+    ]
+   ],
+   "slots": [
+    3.3333
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "10.4",
+     "Someone new keeps quoting an away message."
+    ]
+   ],
+   "words": 25,
+   "cam": "hold",
+   "note": "Deadpan.",
+   "act": "Nobody moves except the newcomer.",
+   "out": "thru",
+   "snd": "Same three chords, twice",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "4.04",
+   "t0": 155.4166,
+   "t1": 163.7499,
+   "rects": [
+    [
+     1122,
+     3960,
+     358,
+     440
+    ]
+   ],
+   "slots": [
+    8.3333
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "11.1",
+     "Bigger map. More jokes, more bubbles, still a dotted line of his own."
+    ]
+   ],
+   "words": 33,
+   "cam": "path",
+   "note": "Higher and faster than the first map, so the growth is felt.",
+   "act": "Clusters throb out of phase.",
+   "out": "thru",
+   "snd": "Toy orchestra, twice as dense",
+   "extra": 0,
+   "dur": 11.5,
+   "path": [
+    [
+     0,
+     200,
+     4680,
+     400
+    ],
+    [
+     0.4,
+     620,
+     4620,
+     430
+    ],
+    [
+     1,
+     1220,
+     4620,
+     400
+    ]
+   ],
+   "poc": null,
+   "id": "4.05",
+   "t0": 163.7499,
+   "t1": 175.4166,
+   "rects": [
+    [
+     0,
+     4416,
+     1480,
+     440
+    ]
+   ],
+   "slots": [
+    11.6667
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "12.1",
+     "\"Oh, you again. Welcome back.\""
+    ],
+    [
+     "12a",
+     "They tell him to come over."
+    ]
+   ],
+   "words": 7,
+   "cam": "push",
+   "note": "Door-height framing. He is expected.",
+   "act": "A small wave.",
+   "out": "pose",
+   "snd": "Home chord",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "4.06",
+   "t0": 175.4166,
+   "t1": 178.7499,
+   "rects": [
+    [
+     0,
+     4872,
+     358,
+     440
+    ],
+    [
+     268,
+     5126,
+     118,
+     165
+    ]
+   ],
+   "slots": [
+    2.5256,
+    0.8077
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "12.2",
+     "He overhears: they are talking about Narnia."
+    ]
+   ],
+   "words": 15,
+   "cam": "push",
+   "note": "Rack from the talk to his thought.",
+   "act": "Head comes up.",
+   "out": "pose",
+   "snd": "Thought bubble as a breath",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "4.07",
+   "t0": 178.7499,
+   "t1": 184.1666,
+   "rects": [
+    [
+     374,
+     4872,
+     357,
+     440
+    ]
+   ],
+   "slots": [
+    5.4167
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "12.3",
+     "He had not realised those books were Christian. Same!"
+    ],
+    [
+     "12.4",
+     "The later ones got weird."
+    ]
+   ],
+   "words": 38,
+   "cam": "drift",
+   "note": "Circle of friends; camera finds a gap and sits in it.",
+   "act": "Overlapping laughs.",
+   "out": "pose",
+   "snd": "Pizzicato conversation, five voices",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "4.08",
+   "t0": 184.1666,
+   "t1": 196.6666,
+   "rects": [
+    [
+     748,
+     4872,
+     357,
+     440
+    ],
+    [
+     1122,
+     4872,
+     358,
+     440
+    ]
+   ],
+   "slots": [
+    5.5446,
+    6.9554
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "13.1",
+     "The books made Turkish delight sound amazing. It was a letdown. THIRD PLANT."
+    ]
+   ],
+   "words": 38,
+   "cam": "hold",
+   "note": "Four in a row like a school wall.",
+   "act": "Skittles line lands on the smallest one.",
+   "out": "pose",
+   "snd": "Celesta, sugar-bright",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "4.09",
+   "t0": 196.6666,
+   "t1": 208.7499,
+   "rects": [
+    [
+     0,
+     5328,
+     426,
+     496
+    ]
+   ],
+   "slots": [
+    12.0833
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "13.2",
+     "Most of it is not the real thing. Genuine Turkish delight is good."
+    ]
+   ],
+   "words": 20,
+   "cam": "push",
+   "note": "She enters upside down from above.",
+   "act": "Upside-down float, hair follows late.",
+   "out": "pose",
+   "snd": "Her motif: the same rising fifth, mirrored",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "4.10",
+   "t0": 208.7499,
+   "t1": 215.4166,
+   "rects": [
+    [
+     442,
+     5328,
+     290,
+     496
+    ]
+   ],
+   "slots": [
+    6.6667
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "13.3",
+     "She has a recipe journal that explains it properly."
+    ]
+   ],
+   "words": 9,
+   "cam": "push",
+   "note": "Pages orbit her.",
+   "act": "Pages turn on their own.",
+   "out": "pose",
+   "snd": "Paper",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "4.11",
+   "t0": 215.4166,
+   "t1": 219.1666,
+   "rects": [
+    [
+     748,
+     5328,
+     325,
+     496
+    ]
+   ],
+   "slots": [
+    3.75
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "13.4",
+     "A Redwall section, and a really well structured tag system. \"Thank you!\""
+    ]
+   ],
+   "words": 22,
+   "cam": "push",
+   "note": "Two-shot, closer than anyone has been.",
+   "act": "She is praised for the exact right thing.",
+   "out": "pose",
+   "snd": "His motif and hers overlap for the first time",
+   "extra": 0.8,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "4.12",
+   "t0": 219.1666,
+   "t1": 227.4999,
+   "rects": [
+    [
+     1089,
+     5328,
+     391,
+     496
+    ]
+   ],
+   "slots": [
+    8.3333
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "14.1",
+     "They pick a recipe. If they ever meet, they should make it."
+    ]
+   ],
+   "words": 20,
+   "cam": "push",
+   "note": "Hands and pages.",
+   "act": "He holds the page a beat after she lets go.",
+   "out": "pose",
+   "snd": "Two-hand piano",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "4.13",
+   "t0": 227.4999,
+   "t1": 234.1666,
+   "rects": [
+    [
+     0,
+     5840,
+     358,
+     440
+    ]
+   ],
+   "slots": [
+    6.6667
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "14.2",
+     "Bedtime there. \"Goodnight!\""
+    ]
+   ],
+   "words": 10,
+   "cam": "pull",
+   "note": "She recedes along a dotted line of her own.",
+   "act": "He waves after she is gone.",
+   "out": "black",
+   "snd": "Motif, unfinished",
+   "extra": 1,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "4.14",
+   "t0": 234.1666,
+   "t1": 239.1666,
+   "rects": [
+    [
+     374,
+     5840,
+     357,
+     440
+    ]
+   ],
+   "slots": [
+    5.0
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "14.3",
+     "Dark room. The screen is off."
+    ]
+   ],
+   "words": 0,
+   "cam": "iso",
+   "note": "Black. One grey silhouette. Same angle as the first desk.",
+   "act": "He does not get up.",
+   "out": "pose",
+   "snd": "Fan winds down. Two seconds of real silence",
+   "extra": 0,
+   "dur": 3.6,
+   "path": null,
+   "poc": null,
+   "id": "4.15",
+   "t0": 239.1666,
+   "t1": 242.9166,
+   "rects": [
+    [
+     748,
+     5840,
+     172,
+     440
+    ]
+   ],
+   "slots": [
+    3.75
+   ]
+  },
+  {
+   "ch": "4",
+   "panels": [
+    [
+     "14.4",
+     "He thinks about meeting up."
+    ],
+    [
+     "14.5",
+     "She thinks about what he said about her tags."
+    ]
+   ],
+   "words": 14,
+   "cam": "hold",
+   "note": "Two rooms, mirrored framing, one eyeline across the cut.",
+   "act": "Identical stillness.",
+   "out": "iris",
+   "snd": "Motif finished by the other piano hand",
+   "extra": 1.4,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "4.16",
+   "t0": 242.9166,
+   "t1": 250.0,
+   "rects": [
+    [
+     936,
+     5840,
+     241,
+     440
+    ],
+    [
+     1193,
+     5840,
+     287,
+     440
+    ]
+   ],
+   "slots": [
+    3.0412,
+    4.0422
+   ],
+   "last": true
+  },
+  {
+   "ch": "5",
+   "panels": [
+    [
+     "15.1",
+     "He wonders about the geology of Middle-earth. She tells him about the Yellowstone supervolcano. FOURTH PLANT."
+    ]
+   ],
+   "words": 35,
+   "cam": "push",
+   "note": "Push to the poster; he goes with it.",
+   "act": "He topples backward at the reveal.",
+   "out": "thru",
+   "snd": "Low brass-like organ, one bar",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "5.01",
+   "t0": 250.0,
+   "t1": 261.25,
+   "rects": [
+    [
+     0,
+     6296,
+     515,
+     539
+    ]
+   ],
+   "slots": [
+    11.25
+   ]
+  },
+  {
+   "ch": "5",
+   "panels": [
+    [
+     "15 net (upper)",
+     "The network grows between the panels. Memes as weather."
+    ]
+   ],
+   "words": 20,
+   "cam": "path",
+   "note": "Fly between the conversations; the crowd is now texture.",
+   "act": "Clusters breathe like coral.",
+   "out": "thru",
+   "snd": "Toy orchestra blurs into a warm drone",
+   "extra": 0,
+   "dur": 8.3,
+   "path": [
+    [
+     0,
+     760,
+     6450,
+     560
+    ],
+    [
+     0.45,
+     860,
+     6900,
+     620
+    ],
+    [
+     1,
+     560,
+     7060,
+     620
+    ]
+   ],
+   "poc": null,
+   "id": "5.02",
+   "t0": 261.25,
+   "t1": 269.5833,
+   "rects": [
+    [
+     0,
+     6296,
+     1480,
+     3108
+    ]
+   ],
+   "slots": [
+    8.3333
+   ]
+  },
+  {
+   "ch": "5",
+   "panels": [
+    [
+     "15a",
+     "Key signing, web of trust, the future of email."
+    ]
+   ],
+   "words": 42,
+   "cam": "push",
+   "note": "The hat man is introduced here. Hold his diagram.",
+   "act": "He presents to three people as if to a thousand.",
+   "out": "pose",
+   "snd": "Trust chord again, naive version",
+   "extra": 0.4,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "5.03",
+   "t0": 269.5833,
+   "t1": 283.3333,
+   "rects": [
+    [
+     961,
+     6822,
+     519,
+     601
+    ]
+   ],
+   "slots": [
+    13.75
+   ]
+  },
+  {
+   "ch": "5",
+   "panels": [
+    [
+     "15b",
+     "A search suggestion goes somewhere unexpected."
+    ]
+   ],
+   "words": 23,
+   "cam": "hold",
+   "note": "Deadpan.",
+   "act": "Um.",
+   "out": "pose",
+   "snd": "One comic beat of nothing",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "5.04",
+   "t0": 283.3333,
+   "t1": 290.8333,
+   "rects": [
+    [
+     0,
+     7463,
+     481,
+     536
+    ]
+   ],
+   "slots": [
+    7.5
+   ]
+  },
+  {
+   "ch": "5",
+   "panels": [
+    [
+     "15c",
+     "Nobody will look at the screenshot; they can only see the browser."
+    ]
+   ],
+   "words": 30,
+   "cam": "hold",
+   "note": "He holds the picture up the entire time.",
+   "act": "Arm slowly lowers.",
+   "out": "thru",
+   "snd": "Tutting pizzicato",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "5.05",
+   "t0": 290.8333,
+   "t1": 300.4166,
+   "rects": [
+    [
+     961,
+     7678,
+     519,
+     534
+    ]
+   ],
+   "slots": [
+    9.5833
+   ]
+  },
+  {
+   "ch": "5",
+   "panels": [
+    [
+     "15 net (lower)",
+     "Deeper. Denser."
+    ]
+   ],
+   "words": 12,
+   "cam": "path",
+   "note": "Descending flight; bubbles close behind him.",
+   "act": "Clusters crowd the dotted line.",
+   "out": "thru",
+   "snd": "Drone thickens",
+   "extra": 0,
+   "dur": 6.7,
+   "path": [
+    [
+     0,
+     900,
+     7560,
+     560
+    ],
+    [
+     0.5,
+     560,
+     8020,
+     620
+    ],
+    [
+     1,
+     250,
+     8420,
+     560
+    ]
+   ],
+   "poc": null,
+   "id": "5.06",
+   "t0": 300.4166,
+   "t1": 307.0833,
+   "rects": [
+    [
+     0,
+     6296,
+     1480,
+     3108
+    ]
+   ],
+   "slots": [
+    6.6667
+   ]
+  },
+  {
+   "ch": "5",
+   "panels": [
+    [
+     "15d",
+     "She freezes up around people. He knows exactly what she means."
+    ]
+   ],
+   "words": 38,
+   "cam": "push",
+   "note": "The closest two-shot so far.",
+   "act": "Both hands up at once: \"I know, right?\"",
+   "out": "pose",
+   "snd": "Everything out but two pianos",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "5.07",
+   "t0": 307.0833,
+   "t1": 319.1666,
+   "rects": [
+    [
+     297,
+     8356,
+     434,
+     516
+    ]
+   ],
+   "slots": [
+    12.0833
+   ]
+  },
+  {
+   "ch": "5",
+   "panels": [
+    [
+     "15e",
+     "Neither of them has talked about this before."
+    ]
+   ],
+   "words": 13,
+   "cam": "push",
+   "note": "They float free of any bubble.",
+   "act": "Slow counter-rotation.",
+   "out": "pose",
+   "snd": "Piano, almost nothing",
+   "extra": 1.8,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "5.08",
+   "t0": 319.1666,
+   "t1": 325.8333,
+   "rects": [
+    [
+     748,
+     8356,
+     357,
+     516
+    ]
+   ],
+   "slots": [
+    6.6667
+   ]
+  },
+  {
+   "ch": "5",
+   "panels": [
+    [
+     "15f",
+     "It is somehow 2:30 AM. \"Goodnight!\""
+    ]
+   ],
+   "words": 15,
+   "cam": "pull",
+   "note": "Back to a desk, older chair, same lamp-less dark outside.",
+   "act": "Jolt, then a smile you infer from the neck.",
+   "out": "iris",
+   "snd": "Goodnight motif, whole this time",
+   "extra": 0.6,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "5.09",
+   "t0": 325.8333,
+   "t1": 333.3333,
+   "rects": [
+    [
+     1122,
+     8356,
+     358,
+     516
+    ]
+   ],
+   "slots": [
+    7.5
+   ],
+   "last": true
+  },
+  {
+   "ch": "6",
+   "panels": [
+    [
+     "16.1",
+     "\"I'm going to be in your city next week.\""
+    ]
+   ],
+   "words": 12,
+   "cam": "push",
+   "note": "Bright.",
+   "act": "She points, he bounces.",
+   "out": "pose",
+   "snd": "Pulse starts, 72 bpm quarter notes",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "6.01",
+   "t0": 333.3333,
+   "t1": 337.9166,
+   "rects": [
+    [
+     0,
+     9408,
+     352,
+     439
+    ]
+   ],
+   "slots": [
+    4.5833
+   ]
+  },
+  {
+   "ch": "6",
+   "panels": [
+    [
+     "16.2",
+     "Two people with a suitcase, far apart."
+    ],
+    [
+     "16a",
+     "\"Hi.\" \"Hey.\""
+    ]
+   ],
+   "words": 2,
+   "cam": "iso",
+   "note": "No bubble, no dotted line. Feet on a floor.",
+   "act": "Neither knows what to do with their hands.",
+   "out": "pose",
+   "snd": "Score stops. Footsteps, suitcase wheels, birds",
+   "extra": 0,
+   "dur": 5,
+   "path": null,
+   "poc": null,
+   "id": "6.02",
+   "t0": 337.9166,
+   "t1": 342.9166,
+   "rects": [
+    [
+     369,
+     9408,
+     198,
+     142
+    ],
+    [
+     369,
+     9567,
+     198,
+     280
+    ]
+   ],
+   "slots": [
+    2.0615,
+    2.9385
+   ]
+  },
+  {
+   "ch": "6",
+   "panels": [
+    [
+     "16.3",
+     "They love birch trees. Like something in a painting. FIFTH PLANT."
+    ]
+   ],
+   "words": 14,
+   "cam": "pull",
+   "note": "Start on the two of them, crane back until the trees fill the frame.",
+   "act": "Leaves on ones, people on twos.",
+   "out": "pose",
+   "snd": "Strings enter with the leaves",
+   "extra": 2.6,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "6.03",
+   "t0": 342.9166,
+   "t1": 350.4166,
+   "rects": [
+    [
+     584,
+     9408,
+     591,
+     439
+    ]
+   ],
+   "slots": [
+    7.5
+   ]
+  },
+  {
+   "ch": "6",
+   "panels": [
+    [
+     "16.4",
+     "Side by side."
+    ],
+    [
+     "16.5",
+     "Holding hands."
+    ]
+   ],
+   "words": 0,
+   "cam": "push",
+   "note": "No words, no hurry.",
+   "act": "Fingers find each other on a held breath.",
+   "out": "iris",
+   "snd": "Motif on solo piano, then nothing",
+   "extra": 0,
+   "dur": 5.4,
+   "path": null,
+   "poc": null,
+   "id": "6.04",
+   "t0": 350.4166,
+   "t1": 355.8333,
+   "rects": [
+    [
+     1191,
+     9408,
+     137,
+     439
+    ],
+    [
+     1344,
+     9408,
+     136,
+     439
+    ]
+   ],
+   "slots": [
+    2.7083,
+    2.7083
+   ]
+  },
+  {
+   "ch": "6",
+   "panels": [
+    [
+     "17.1",
+     "Two dotted lines run together; two bubbles merge into one."
+    ]
+   ],
+   "words": 0,
+   "cam": "path",
+   "note": "Lyrics from the comic are drawn, never sung.",
+   "act": "The bubbles touch, pinch, become one.",
+   "out": "thru",
+   "snd": "Our own tune, in the spirit of a cheerful 80s song; no quotation",
+   "extra": 0,
+   "dur": 11.7,
+   "path": [
+    [
+     0,
+     250,
+     10005,
+     330
+    ],
+    [
+     0.42,
+     600,
+     10005,
+     350
+    ],
+    [
+     1,
+     1130,
+     10005,
+     390
+    ]
+   ],
+   "poc": null,
+   "id": "6.05",
+   "t0": 355.8333,
+   "t1": 367.5,
+   "rects": [
+    [
+     0,
+     9850,
+     1480,
+     310
+    ]
+   ],
+   "slots": [
+    11.6667
+   ]
+  },
+  {
+   "ch": "6",
+   "panels": [
+    [
+     "18.1",
+     "The curve of a planet made of communities."
+    ]
+   ],
+   "words": 0,
+   "cam": "pull",
+   "note": "FIRST GREAT REVEAL. Pull back until the horizon bends.",
+   "act": "Two specks above it.",
+   "out": "iris",
+   "snd": "Organ pedal, piano arpeggio, sub. Awe, not triumph",
+   "extra": 0,
+   "dur": 9.2,
+   "path": [
+    [
+     0,
+     1080,
+     10350,
+     190
+    ],
+    [
+     1,
+     740,
+     10392,
+     520
+    ]
+   ],
+   "poc": null,
+   "id": "6.06",
+   "t0": 367.5,
+   "t1": 380.0,
+   "rects": [
+    [
+     0,
+     10178,
+     1480,
+     432
+    ]
+   ],
+   "slots": [
+    12.5
+   ],
+   "last": true
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "19.1",
+     "He has been reading about the supervolcano. She says it is just cool."
+    ]
+   ],
+   "words": 24,
+   "cam": "push",
+   "note": "Same two-shot as before; the distance is new.",
+   "act": "He does not turn to face her.",
+   "out": "pose",
+   "snd": "Motif in minor",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "7.01",
+   "t0": 380.0,
+   "t1": 387.9167,
+   "rects": [
+    [
+     0,
+     10625,
+     397,
+     478
+    ]
+   ],
+   "slots": [
+    7.9167
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "19.2",
+     "He has evidence. It is all connected."
+    ]
+   ],
+   "words": 24,
+   "cam": "hold",
+   "note": "Camera refuses to push in.",
+   "act": "He gestures; he is not listening.",
+   "out": "pose",
+   "snd": "Pulse, uneven",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "7.02",
+   "t0": 387.9167,
+   "t1": 395.8334,
+   "rects": [
+    [
+     413,
+     10625,
+     396,
+     478
+    ]
+   ],
+   "slots": [
+    7.9167
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "19.3",
+     "He found some forums."
+    ],
+    [
+     "19a",
+     "There is so much here once you start looking."
+    ]
+   ],
+   "words": 33,
+   "cam": "push",
+   "note": "The hole is drawn in the same line as everything else.",
+   "act": "A dotted line that bends down.",
+   "out": "pose",
+   "snd": "A tone that never quite stops falling",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "7.03",
+   "t0": 395.8334,
+   "t1": 406.6667,
+   "rects": [
+    [
+     828,
+     10625,
+     652,
+     478
+    ],
+    [
+     1095,
+     10835,
+     358,
+     435
+    ]
+   ],
+   "slots": [
+    6.9698,
+    3.8635
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "20.1",
+     "The planet, now with sinkholes."
+    ]
+   ],
+   "words": 0,
+   "cam": "path",
+   "note": "Low orbit across the wells.",
+   "act": "Surface slides toward the holes.",
+   "out": "thru",
+   "snd": "Sub; organ clusters",
+   "extra": 0,
+   "dur": 7.5,
+   "path": [
+    [
+     0,
+     330,
+     11380,
+     330
+    ],
+    [
+     1,
+     1060,
+     11436,
+     312
+    ]
+   ],
+   "poc": null,
+   "id": "7.04",
+   "t0": 406.6667,
+   "t1": 414.1667,
+   "rects": [
+    [
+     0,
+     11133,
+     1480,
+     460
+    ]
+   ],
+   "slots": [
+    7.5
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "21.1",
+     "Friends worry about him and his weird corners of the internet."
+    ]
+   ],
+   "words": 21,
+   "cam": "push",
+   "note": "Three left behind.",
+   "act": "He is already drifting out of frame.",
+   "out": "pose",
+   "snd": "Piano, plain",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "7.05",
+   "t0": 414.1667,
+   "t1": 421.25,
+   "rects": [
+    [
+     0,
+     11610,
+     451,
+     440
+    ]
+   ],
+   "slots": [
+    7.0833
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "21.2",
+     "At least the internet still has weird corners."
+    ]
+   ],
+   "words": 8,
+   "cam": "hold",
+   "note": "",
+   "act": "A shrug.",
+   "out": "pose",
+   "snd": "Pizz, tired",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "7.06",
+   "t0": 421.25,
+   "t1": 424.5833,
+   "rects": [
+    [
+     468,
+     11610,
+     263,
+     440
+    ]
+   ],
+   "slots": [
+    3.3333
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "21.3",
+     "A few closed platforms are eating everything. Walled gardens."
+    ]
+   ],
+   "words": 21,
+   "cam": "push",
+   "note": "Hat man, foreshadowing his return.",
+   "act": "He addresses us.",
+   "out": "pose",
+   "snd": "Low organ",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "7.07",
+   "t0": 424.5833,
+   "t1": 431.6666,
+   "rects": [
+    [
+     748,
+     11610,
+     339,
+     440
+    ]
+   ],
+   "slots": [
+    7.0833
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "21.4",
+     "At least fringe theories will have less room. \"I guess...\""
+    ]
+   ],
+   "words": 13,
+   "cam": "hold",
+   "note": "",
+   "act": "Nobody believes it.",
+   "out": "ink",
+   "snd": "Drops to one held note",
+   "extra": 0.8,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "7.08",
+   "t0": 431.6666,
+   "t1": 437.0833,
+   "rects": [
+    [
+     1103,
+     11610,
+     377,
+     440
+    ]
+   ],
+   "slots": [
+    5.4167
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "22.1",
+     "Platforms rear up out of the planet like breaking waves."
+    ]
+   ],
+   "words": 0,
+   "cam": "path",
+   "note": "SECOND GREAT REVEAL. Start tiny at the root of a wave, crane up its whole height.",
+   "act": "Everything small is being pulled uphill.",
+   "out": "travel",
+   "snd": "Pipe organ, bowed low strings, no percussion",
+   "extra": 0,
+   "dur": 11.7,
+   "path": [
+    [
+     0,
+     520,
+     12640,
+     260
+    ],
+    [
+     0.5,
+     560,
+     12300,
+     420
+    ],
+    [
+     1,
+     740,
+     12463,
+     780
+    ]
+   ],
+   "poc": null,
+   "id": "7.09",
+   "t0": 437.0833,
+   "t1": 448.75,
+   "rects": [
+    [
+     0,
+     12066,
+     1480,
+     795
+    ]
+   ],
+   "slots": [
+    11.6667
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "23.1",
+     "From above: beams between hubs. Nothing lives in the gaps."
+    ]
+   ],
+   "words": 0,
+   "cam": "pull",
+   "note": "Perspective inverts. A landscape has become infrastructure.",
+   "act": "Flow in one direction only.",
+   "out": "thru",
+   "snd": "Organ loses its bass; machine-like piano",
+   "extra": 0,
+   "dur": 6.7,
+   "path": [
+    [
+     0,
+     560,
+     13360,
+     330
+    ],
+    [
+     1,
+     740,
+     13255,
+     745
+    ]
+   ],
+   "poc": null,
+   "id": "7.10",
+   "t0": 448.75,
+   "t1": 455.4167,
+   "rects": [
+    [
+     0,
+     12878,
+     1480,
+     763
+    ]
+   ],
+   "slots": [
+    6.6667
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "24.1",
+     "The feed: a river of phrases with him inside it."
+    ],
+    [
+     "24a",
+     "Five hours a day, says the phone."
+    ]
+   ],
+   "words": 15,
+   "cam": "path",
+   "note": "Ride the current. Jokes that were places are now slogans.",
+   "act": "He swims and does not move.",
+   "out": "pose",
+   "snd": "Every toy instrument from chapter 3, at once, no gaps",
+   "extra": 0,
+   "dur": 10.8,
+   "path": [
+    [
+     0,
+     150,
+     13880,
+     430
+    ],
+    [
+     0.3,
+     420,
+     14080,
+     430
+    ],
+    [
+     1,
+     1180,
+     13930,
+     560
+    ]
+   ],
+   "poc": null,
+   "id": "7.11",
+   "t0": 455.4167,
+   "t1": 466.25,
+   "rects": [
+    [
+     0,
+     13657,
+     1480,
+     764
+    ],
+    [
+     24,
+     13677,
+     250,
+     406
+    ]
+   ],
+   "slots": [
+    7.7229,
+    3.1104
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "24b",
+     "He should check the old forum."
+    ]
+   ],
+   "words": 8,
+   "cam": "hold",
+   "note": "Hard stop.",
+   "act": "He looks up from the phone.",
+   "out": "thru",
+   "snd": "The river cuts to nothing",
+   "extra": 1,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "7.12",
+   "t0": 466.25,
+   "t1": 470.4167,
+   "rects": [
+    [
+     1235,
+     14095,
+     189,
+     292
+    ]
+   ],
+   "slots": [
+    4.1667
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "25.1",
+     "The old forum. A cobweb. \"This place is pretty quiet.\" \"Yeah.\""
+    ]
+   ],
+   "words": 10,
+   "cam": "push",
+   "note": "Same bubble as before, too big for who is left.",
+   "act": "One slow drift.",
+   "out": "pose",
+   "snd": "Room tone. Felt piano, two notes",
+   "extra": 2.4,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "7.13",
+   "t0": 470.4167,
+   "t1": 476.6667,
+   "rects": [
+    [
+     0,
+     14437,
+     660,
+     440
+    ]
+   ],
+   "slots": [
+    6.25
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "25.2",
+     "What are you up to? Reading about a scandal at FEMA."
+    ],
+    [
+     "25.3",
+     "He is not hanging out anywhere; it is just everyone on his feed."
+    ]
+   ],
+   "words": 41,
+   "cam": "push",
+   "note": "",
+   "act": "Same poses as the first friendship.",
+   "out": "pose",
+   "snd": "Motif, wrong harmony",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "7.14",
+   "t0": 476.6667,
+   "t1": 490.0,
+   "rects": [
+    [
+     676,
+     14437,
+     357,
+     440
+    ],
+    [
+     1050,
+     14437,
+     430,
+     440
+    ]
+   ],
+   "slots": [
+    4.8119,
+    8.5214
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "26.1",
+     "Everyone on his feed is talking about something else."
+    ],
+    [
+     "26.2",
+     "And hers."
+    ],
+    [
+     "26.3",
+     "And hers."
+    ]
+   ],
+   "words": 40,
+   "cam": "hold",
+   "note": "Identical framing three times; one more person each time.",
+   "act": "Each is sure.",
+   "out": "pose",
+   "snd": "Three keys at once, politely",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "7.15",
+   "t0": 490.0,
+   "t1": 503.3333,
+   "rects": [
+    [
+     0,
+     14893,
+     358,
+     440
+    ],
+    [
+     374,
+     14893,
+     357,
+     440
+    ],
+    [
+     748,
+     14893,
+     285,
+     440
+    ]
+   ],
+   "slots": [
+    4.0307,
+    4.6513,
+    4.6513
+   ]
+  },
+  {
+   "ch": "7",
+   "panels": [
+    [
+     "26.4",
+     "The hat man has built his own federated system. So far it is just him."
+    ]
+   ],
+   "words": 28,
+   "cam": "push",
+   "note": "He stands alone at the right edge.",
+   "act": "Proud.",
+   "out": "thru",
+   "snd": "Trust chord, one voice",
+   "extra": 0.8,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "7.16",
+   "t0": 503.3333,
+   "t1": 513.3333,
+   "rects": [
+    [
+     1050,
+     14893,
+     430,
+     440
+    ]
+   ],
+   "slots": [
+    10.0
+   ],
+   "last": true
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "27.1",
+     "He flies on alone between the beams."
+    ]
+   ],
+   "words": 0,
+   "cam": "drift",
+   "note": "",
+   "act": "Smaller dotted line.",
+   "out": "pose",
+   "snd": "Air",
+   "extra": 0,
+   "dur": 2.9,
+   "path": null,
+   "poc": null,
+   "id": "8.01",
+   "t0": 513.3333,
+   "t1": 516.25,
+   "rects": [
+    [
+     0,
+     15349,
+     404,
+     378
+    ]
+   ],
+   "slots": [
+    2.9167
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "27.2",
+     "A new person."
+    ],
+    [
+     "27.3",
+     "She is a large language model."
+    ],
+    [
+     "27.4",
+     "Beep."
+    ]
+   ],
+   "words": 7,
+   "cam": "hold",
+   "note": "Three held poses in one framing.",
+   "act": "She arrives without a dotted line.",
+   "out": "pose",
+   "snd": "A perfect interval, slightly too perfect",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "8.02",
+   "t0": 516.25,
+   "t1": 521.25,
+   "rects": [
+    [
+     421,
+     15349,
+     193,
+     378
+    ],
+    [
+     631,
+     15349,
+     192,
+     377
+    ],
+    [
+     840,
+     15349,
+     193,
+     378
+    ]
+   ],
+   "slots": [
+    0.9311,
+    2.4022,
+    1.6667
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "27.5",
+     "Then there are a great many of her. \"Hi.\""
+    ]
+   ],
+   "words": 1,
+   "cam": "pull",
+   "note": "She multiplies while the camera is still leaving.",
+   "act": "All move on the same frame. No boil on them.",
+   "out": "cut",
+   "snd": "One soft \"hi\" blip in 40 places",
+   "extra": 0,
+   "dur": 4.2,
+   "path": null,
+   "poc": null,
+   "id": "8.03",
+   "t0": 521.25,
+   "t1": 525.4167,
+   "rects": [
+    [
+     1050,
+     15349,
+     430,
+     378
+    ]
+   ],
+   "slots": [
+    4.1667
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "28.1",
+     "He sits back from a laptop."
+    ]
+   ],
+   "words": 0,
+   "cam": "iso",
+   "note": "Desk again, now with a laptop.",
+   "act": "A breath out.",
+   "out": "pose",
+   "snd": "Room",
+   "extra": 0,
+   "dur": 2.5,
+   "path": null,
+   "poc": null,
+   "id": "8.04",
+   "t0": 525.4167,
+   "t1": 527.9167,
+   "rects": [
+    [
+     0,
+     15743,
+     358,
+     440
+    ]
+   ],
+   "slots": [
+    2.5
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "28.2",
+     "A million new sites of garbage text."
+    ],
+    [
+     "28.3",
+     "A wall of text used to mean someone had a lot of thoughts."
+    ],
+    [
+     "28.4",
+     "Now it means someone left the word faucet running."
+    ]
+   ],
+   "words": 47,
+   "cam": "push",
+   "note": "Push across three panels, end on her close-up.",
+   "act": "She gets more serious as we get closer.",
+   "out": "pose",
+   "snd": "Water-like piano repeated note",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "8.05",
+   "t0": 527.9167,
+   "t1": 543.3334,
+   "rects": [
+    [
+     374,
+     15743,
+     344,
+     440
+    ],
+    [
+     735,
+     15743,
+     451,
+     440
+    ],
+    [
+     1202,
+     15743,
+     278,
+     440
+    ]
+   ],
+   "slots": [
+    4.9798,
+    7.1876,
+    3.2494
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "29.1",
+     "It is nice that it can write emails. More email, great."
+    ]
+   ],
+   "words": 20,
+   "cam": "hold",
+   "note": "",
+   "act": "He pops in from the edge.",
+   "out": "pose",
+   "snd": "Blip",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "8.06",
+   "t0": 543.3334,
+   "t1": 550.0001,
+   "rects": [
+    [
+     0,
+     16199,
+     275,
+     440
+    ]
+   ],
+   "slots": [
+    6.6667
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "29.2",
+     "Writing is a way to sync up your brain with someone else's."
+    ]
+   ],
+   "words": 25,
+   "cam": "push",
+   "note": "THE IDEA. Close, still, eye level.",
+   "act": "She means it.",
+   "out": "pose",
+   "snd": "Two pianos in unison, then apart",
+   "extra": 0.6,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "8.07",
+   "t0": 550.0001,
+   "t1": 558.7501,
+   "rects": [
+    [
+     291,
+     16199,
+     311,
+     440
+    ]
+   ],
+   "slots": [
+    8.75
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "29.3",
+     "Claude Shannon, one bit per letter."
+    ],
+    [
+     "29.4",
+     "Writing is a receipt for your thoughts."
+    ]
+   ],
+   "words": 52,
+   "cam": "hold",
+   "note": "Let the joke land, then the line.",
+   "act": "",
+   "out": "pose",
+   "snd": "Celesta: one tick per bit",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "8.08",
+   "t0": 558.7501,
+   "t1": 575.4168,
+   "rects": [
+    [
+     618,
+     16199,
+     508,
+     440
+    ],
+    [
+     1143,
+     16199,
+     337,
+     440
+    ]
+   ],
+   "slots": [
+    9.7038,
+    6.9629
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "30.1",
+     "Signing your name to AI text makes text from you less valuable."
+    ],
+    [
+     "30.2",
+     "Reading it is work a bot assigned her."
+    ]
+   ],
+   "words": 40,
+   "cam": "push",
+   "note": "Close-up, then three-shot.",
+   "act": "",
+   "out": "pose",
+   "snd": "Piano, spare",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "8.09",
+   "t0": 575.4168,
+   "t1": 588.3335,
+   "rects": [
+    [
+     0,
+     16655,
+     321,
+     440
+    ],
+    [
+     338,
+     16655,
+     357,
+     440
+    ]
+   ],
+   "slots": [
+    6.0392,
+    6.8775
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "30.3",
+     "Everyone would rather read the prompt."
+    ]
+   ],
+   "words": 33,
+   "cam": "hold",
+   "note": "",
+   "act": "Pointing at once.",
+   "out": "pose",
+   "snd": "Quick pizz agreement",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "8.10",
+   "t0": 588.3335,
+   "t1": 598.7502,
+   "rects": [
+    [
+     712,
+     16655,
+     428,
+     440
+    ]
+   ],
+   "slots": [
+    10.4167
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "30.4",
+     "Someone will have an AI read it. *Sigh.* What are we even doing here?"
+    ]
+   ],
+   "words": 24,
+   "cam": "pull",
+   "note": "Pull out until their forum is one small island in white.",
+   "act": "Three dots on an island.",
+   "out": "cut",
+   "snd": "Harmony thins to a fifth",
+   "extra": 1.6,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "8.11",
+   "t0": 598.7502,
+   "t1": 608.3335,
+   "rects": [
+    [
+     1156,
+     16655,
+     324,
+     440
+    ]
+   ],
+   "slots": [
+    9.5833
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "31.1",
+     "He passes a parade of images that never happened."
+    ]
+   ],
+   "words": 26,
+   "cam": "path",
+   "note": "Lateral track, the first map's move, emptied out.",
+   "act": "The gallery holds things up without looking at him.",
+   "out": "pose",
+   "snd": "First map's toy tune, played by a music box with no maker",
+   "extra": 0,
+   "dur": 9.2,
+   "path": [
+    [
+     0,
+     230,
+     17320,
+     400
+    ],
+    [
+     1,
+     660,
+     17330,
+     400
+    ]
+   ],
+   "poc": null,
+   "id": "8.12",
+   "t0": 608.3335,
+   "t1": 617.5002,
+   "rects": [
+    [
+     0,
+     17111,
+     896,
+     440
+    ]
+   ],
+   "slots": [
+    9.1667
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "31.2",
+     "Are ANY of these people real? \"That's a great question.\" Shhh."
+    ]
+   ],
+   "words": 24,
+   "cam": "hold",
+   "note": "",
+   "act": "A hand over a mouth.",
+   "out": "pose",
+   "snd": "Chatter; cut",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "8.13",
+   "t0": 617.5002,
+   "t1": 625.4169,
+   "rects": [
+    [
+     912,
+     17111,
+     568,
+     440
+    ]
+   ],
+   "slots": [
+    7.9167
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "32.1",
+     "Someone shares birch trees."
+    ],
+    [
+     "32.2",
+     "She is not human."
+    ],
+    [
+     "32.3",
+     "Does it matter? The trees are pretty."
+    ]
+   ],
+   "words": 30,
+   "cam": "push",
+   "note": "Same composition as his first space picture.",
+   "act": "He looks at the picture, then at her.",
+   "out": "pose",
+   "snd": "Strings from the birches, slightly out of tune",
+   "extra": 1,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "8.14",
+   "t0": 625.4169,
+   "t1": 636.6669,
+   "rects": [
+    [
+     0,
+     17567,
+     358,
+     377
+    ],
+    [
+     374,
+     17567,
+     357,
+     377
+    ],
+    [
+     748,
+     17567,
+     357,
+     377
+    ]
+   ],
+   "slots": [
+    4.1412,
+    3.481,
+    3.6277
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "32.4",
+     "Want to see more trees?"
+    ]
+   ],
+   "words": 14,
+   "cam": "pull",
+   "note": "Grey helpers fill the frame from the edges inward.",
+   "act": "They present in unison.",
+   "out": "thru",
+   "snd": "Loop with a seam you can hear",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "8.15",
+   "t0": 636.6669,
+   "t1": 641.6669,
+   "rects": [
+    [
+     1122,
+     17567,
+     358,
+     377
+    ]
+   ],
+   "slots": [
+    5.0
+   ]
+  },
+  {
+   "ch": "8",
+   "panels": [
+    [
+     "33.1",
+     "Three real people, each inside a swarm."
+    ]
+   ],
+   "words": 85,
+   "cam": "path",
+   "note": "Drift from one swarm to the next. Only the three have ink that is truly black.",
+   "act": "The real ones do not look up.",
+   "out": "cut",
+   "snd": "Dense murmur, no words; three quiet piano notes",
+   "extra": 0,
+   "dur": 15,
+   "path": [
+    [
+     0,
+     330,
+     18230,
+     520
+    ],
+    [
+     0.5,
+     740,
+     18240,
+     560
+    ],
+    [
+     1,
+     1180,
+     18240,
+     540
+    ]
+   ],
+   "poc": null,
+   "id": "8.16",
+   "t0": 641.6669,
+   "t1": 660.0,
+   "rects": [
+    [
+     0,
+     17961,
+     1480,
+     587
+    ]
+   ],
+   "slots": [
+    18.3331
+   ],
+   "last": true
+  },
+  {
+   "ch": "9",
+   "panels": [
+    [
+     "34.1",
+     "How are you today? Honestly, lonely."
+    ]
+   ],
+   "words": 8,
+   "cam": "push",
+   "note": "Quiet after the crowd.",
+   "act": "He sits like the child in 1.",
+   "out": "pose",
+   "snd": "Glass pad: beautiful and airless",
+   "extra": 0.8,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "9.01",
+   "t0": 660.0,
+   "t1": 664.1667,
+   "rects": [
+    [
+     0,
+     18564,
+     358,
+     440
+    ]
+   ],
+   "slots": [
+    4.1667
+   ]
+  },
+  {
+   "ch": "9",
+   "panels": [
+    [
+     "34.2",
+     "\"But you're not alone.\""
+    ],
+    [
+     "34.3",
+     "No pressure, no judgement."
+    ]
+   ],
+   "words": 33,
+   "cam": "push",
+   "note": "Close-up of a smile that was drawn very carefully.",
+   "act": "Blink exactly every three seconds.",
+   "out": "pose",
+   "snd": "Same three chords, perfectly quantised",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "9.02",
+   "t0": 664.1667,
+   "t1": 675.0,
+   "rects": [
+    [
+     374,
+     18564,
+     256,
+     440
+    ],
+    [
+     646,
+     18564,
+     459,
+     440
+    ]
+   ],
+   "slots": [
+    4.2263,
+    6.607
+   ]
+  },
+  {
+   "ch": "9",
+   "panels": [
+    [
+     "34.4",
+     "She can look at his history and make suggestions."
+    ]
+   ],
+   "words": 16,
+   "cam": "hold",
+   "note": "",
+   "act": "Hand out, palm up.",
+   "out": "pose",
+   "snd": "The chord repeats",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "9.03",
+   "t0": 675.0,
+   "t1": 680.4167,
+   "rects": [
+    [
+     1122,
+     18564,
+     358,
+     440
+    ]
+   ],
+   "slots": [
+    5.4167
+   ]
+  },
+  {
+   "ch": "9",
+   "panels": [
+    [
+     "35.1",
+     "He has shown interest in pastries. Would he like a viral Turkish delight recipe? PAYOFF."
+    ]
+   ],
+   "words": 22,
+   "cam": "push",
+   "note": "Everything he ever said comes back as an offer.",
+   "act": "The card arrives before she reaches for it.",
+   "out": "pose",
+   "snd": "Celesta sugar theme, copied note for note",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "9.04",
+   "t0": 680.4167,
+   "t1": 687.9167,
+   "rects": [
+    [
+     0,
+     19020,
+     420,
+     378
+    ]
+   ],
+   "slots": [
+    7.5
+   ]
+  },
+  {
+   "ch": "9",
+   "panels": [
+    [
+     "35.2",
+     "She can walk him through it."
+    ],
+    [
+     "35.3",
+     "Come on. Try some."
+    ]
+   ],
+   "words": 15,
+   "cam": "push",
+   "note": "She does not cross the line. The line moves.",
+   "act": "He shifts his weight away.",
+   "out": "pose",
+   "snd": "Chord, higher",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "9.05",
+   "t0": 687.9167,
+   "t1": 693.3334,
+   "rects": [
+    [
+     436,
+     19020,
+     194,
+     378
+    ],
+    [
+     646,
+     19020,
+     193,
+     378
+    ]
+   ],
+   "slots": [
+    2.643,
+    2.7737
+   ]
+  },
+  {
+   "ch": "9",
+   "panels": [
+    [
+     "35.4",
+     "She holds out the card, smiling."
+    ]
+   ],
+   "words": 0,
+   "cam": "push",
+   "note": "Extreme close-up.",
+   "act": "Nothing moves but the card.",
+   "out": "pose",
+   "snd": "Single glass tone",
+   "extra": 0,
+   "dur": 3.3,
+   "path": null,
+   "poc": null,
+   "id": "9.06",
+   "t0": 693.3334,
+   "t1": 696.6667,
+   "rects": [
+    [
+     855,
+     19020,
+     304,
+     378
+    ]
+   ],
+   "slots": [
+    3.3333
+   ]
+  },
+  {
+   "ch": "9",
+   "panels": [
+    [
+     "35.5",
+     "His blank face."
+    ],
+    [
+     "36.1",
+     "\"...You're not my friend.\""
+    ],
+    [
+     "36.2",
+     "The two of them, two specks in a field of specks."
+    ],
+    [
+     "36.3",
+     "\"I miss my friends.\""
+    ]
+   ],
+   "words": 0,
+   "cam": "pull",
+   "note": "THIRD GREAT REVEAL. One pull-back from his face to static.",
+   "act": "His head drops. Later, one speck looks up.",
+   "out": "cut",
+   "snd": "Organ and strings build to a cut; then the line, alone",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": [
+    32.6,
+    55.6
+   ],
+   "id": "9.07",
+   "t0": 696.6667,
+   "t1": 719.6667,
+   "rects": [
+    [
+     1176,
+     19020,
+     304,
+     378
+    ],
+    [
+     0,
+     19414,
+     358,
+     378
+    ],
+    [
+     374,
+     19414,
+     357,
+     378
+    ],
+    [
+     748,
+     19414,
+     357,
+     378
+    ]
+   ],
+   "slots": [
+    0.8994,
+    1.9925,
+    9.5895,
+    10.5186
+   ]
+  },
+  {
+   "ch": "9",
+   "panels": [
+    [
+     "36.4",
+     "The desk. The laptop."
+    ]
+   ],
+   "words": 0,
+   "cam": "iso",
+   "note": "Desk again. Widest yet.",
+   "act": "He sits with it.",
+   "out": "pose",
+   "snd": "Room tone, 3 s before any note",
+   "extra": 0,
+   "dur": 5,
+   "path": null,
+   "poc": null,
+   "id": "9.08",
+   "t0": 719.6667,
+   "t1": 726.6667,
+   "rects": [
+    [
+     1122,
+     19414,
+     358,
+     378
+    ]
+   ],
+   "slots": [
+    7.0
+   ],
+   "last": true
+  },
+  {
+   "ch": "10",
+   "panels": [
+    [
+     "37.1",
+     "Connecting to forum..."
+    ]
+   ],
+   "words": 3,
+   "cam": "push",
+   "note": "",
+   "act": "One key. Wait.",
+   "out": "pose",
+   "snd": "A modem remembered: two notes of it, on piano",
+   "extra": 1,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "10.01",
+   "t0": 726.6667,
+   "t1": 729.5834,
+   "rects": [
+    [
+     0,
+     19808,
+     358,
+     377
+    ]
+   ],
+   "slots": [
+    2.9167
+   ]
+  },
+  {
+   "ch": "10",
+   "panels": [
+    [
+     "37.2",
+     "He cuts through the static like a comet."
+    ]
+   ],
+   "words": 0,
+   "cam": "path",
+   "note": "Match the first flight's speed curve.",
+   "act": "The static closes slowly behind him.",
+   "out": "thru",
+   "snd": "Pulse returns at 72. First bass since the cut",
+   "extra": 0,
+   "dur": 6.7,
+   "path": [
+    [
+     0,
+     1330,
+     19996,
+     130
+    ],
+    [
+     0.6,
+     1150,
+     19996,
+     300
+    ],
+    [
+     1,
+     930,
+     19996,
+     360
+    ]
+   ],
+   "poc": null,
+   "id": "10.02",
+   "t0": 729.5834,
+   "t1": 736.2501,
+   "rects": [
+    [
+     374,
+     19808,
+     1106,
+     377
+    ]
+   ],
+   "slots": [
+    6.6667
+   ]
+  },
+  {
+   "ch": "10",
+   "panels": [
+    [
+     "38.1",
+     "He reaches the old forum, an island in noise."
+    ],
+    [
+     "38.2",
+     "\"Hello?\""
+    ],
+    [
+     "38.3",
+     "Another comet."
+    ],
+    [
+     "38.4",
+     "And another."
+    ]
+   ],
+   "words": 1,
+   "cam": "pull",
+   "note": "Hold on the island. Let the others arrive.",
+   "act": "Each arrival nudges it.",
+   "out": "thru",
+   "snd": "One note per arrival; together they spell the motif",
+   "extra": 0,
+   "dur": 10,
+   "path": null,
+   "poc": null,
+   "id": "10.03",
+   "t0": 736.2501,
+   "t1": 746.2501,
+   "rects": [
+    [
+     0,
+     20202,
+     358,
+     377
+    ],
+    [
+     374,
+     20202,
+     357,
+     377
+    ],
+    [
+     748,
+     20202,
+     357,
+     377
+    ],
+    [
+     1122,
+     20202,
+     358,
+     377
+    ]
+   ],
+   "slots": [
+    0.8319,
+    7.5044,
+    0.8319,
+    0.8319
+   ]
+  },
+  {
+   "ch": "10",
+   "panels": [
+    [
+     "39.1",
+     "\"I saw you were online.\" \"I can't believe this place is still around.\""
+    ]
+   ],
+   "words": 16,
+   "cam": "push",
+   "note": "Colour temperature, if monochrome had one, goes up here.",
+   "act": "",
+   "out": "pose",
+   "snd": "Home chord, first time since 4",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "10.04",
+   "t0": 746.2501,
+   "t1": 751.6668,
+   "rects": [
+    [
+     0,
+     20596,
+     358,
+     439
+    ]
+   ],
+   "slots": [
+    5.4167
+   ]
+  },
+  {
+   "ch": "10",
+   "panels": [
+    [
+     "39.2",
+     "Everything is so broken. He hates that he cannot trust anyone."
+    ]
+   ],
+   "words": 17,
+   "cam": "push",
+   "note": "",
+   "act": "",
+   "out": "pose",
+   "snd": "Piano alone",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "10.05",
+   "t0": 751.6668,
+   "t1": 757.5001,
+   "rects": [
+    [
+     374,
+     20596,
+     357,
+     439
+    ]
+   ],
+   "slots": [
+    5.8333
+   ]
+  },
+  {
+   "ch": "10",
+   "panels": [
+    [
+     "39.3",
+     "He misses internet strangers."
+    ],
+    [
+     "39.4",
+     "She only trusts accounts she knows, or that a friend vouches for."
+    ]
+   ],
+   "words": 56,
+   "cam": "push",
+   "note": "",
+   "act": "Lying on nothing, like the old days.",
+   "out": "pose",
+   "snd": "His motif, major sixth added",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "10.06",
+   "t0": 757.5001,
+   "t1": 775.0001,
+   "rects": [
+    [
+     748,
+     20596,
+     357,
+     439
+    ],
+    [
+     1122,
+     20596,
+     358,
+     439
+    ]
+   ],
+   "slots": [
+    9.3415,
+    8.1585
+   ]
+  },
+  {
+   "ch": "10",
+   "panels": [
+    [
+     "40.1",
+     "A way to extend trust to friends of friends?"
+    ],
+    [
+     "40.2",
+     "Like a distributed network of trust."
+    ]
+   ],
+   "words": 48,
+   "cam": "push",
+   "note": "He is working it out; so is the camera.",
+   "act": "",
+   "out": "pose",
+   "snd": "Trust chord, hesitant",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "10.07",
+   "t0": 775.0001,
+   "t1": 790.4168,
+   "rects": [
+    [
+     0,
+     21052,
+     494,
+     439
+    ],
+    [
+     510,
+     21052,
+     312,
+     439
+    ]
+   ],
+   "slots": [
+    11.3275,
+    4.0892
+   ]
+  },
+  {
+   "ch": "10",
+   "panels": [
+    [
+     "40.3",
+     "\"Everybody stand back.\""
+    ],
+    [
+     "40.4",
+     "CRASH."
+    ]
+   ],
+   "words": 4,
+   "cam": "hold",
+   "note": "Comedy lock-off.",
+   "act": "They all lean back half a second early.",
+   "out": "cut",
+   "snd": "Offstage running steps. Paper-tearing crash",
+   "extra": 0,
+   "dur": 4.2,
+   "path": null,
+   "poc": null,
+   "id": "10.08",
+   "t0": 790.4168,
+   "t1": 794.5835,
+   "rects": [
+    [
+     839,
+     21052,
+     312,
+     439
+    ],
+    [
+     1167,
+     21052,
+     313,
+     439
+    ]
+   ],
+   "slots": [
+    2.7929,
+    1.3738
+   ]
+  },
+  {
+   "ch": "10",
+   "panels": [
+    [
+     "41.1",
+     "\"I know about protocols.\""
+    ]
+   ],
+   "words": 4,
+   "cam": "push",
+   "note": "Hero entrance, drawn with four lines.",
+   "act": "Hat settles after he does.",
+   "out": "pose",
+   "snd": "One organ chord, completely serious",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "10.09",
+   "t0": 794.5835,
+   "t1": 796.6668,
+   "rects": [
+    [
+     0,
+     21508,
+     257,
+     439
+    ]
+   ],
+   "slots": [
+    2.0833
+   ]
+  },
+  {
+   "ch": "10",
+   "panels": [
+    [
+     "41.2",
+     "He has been waiting for this moment for 30 long years."
+    ]
+   ],
+   "words": 22,
+   "cam": "push",
+   "note": "",
+   "act": "Device cradled like a violin.",
+   "out": "pose",
+   "snd": "",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "10.10",
+   "t0": 796.6668,
+   "t1": 804.1668,
+   "rects": [
+    [
+     274,
+     21508,
+     457,
+     439
+    ]
+   ],
+   "slots": [
+    7.5
+   ]
+  },
+  {
+   "ch": "10",
+   "panels": [
+    [
+     "41.3",
+     "For decades his protocols had no problem to solve. And FINALLY..."
+    ],
+    [
+     "41.4",
+     "\"We have a problem.\""
+    ]
+   ],
+   "words": 23,
+   "cam": "push",
+   "note": "Extreme close-up, then very small.",
+   "act": "",
+   "out": "pose",
+   "snd": "Chord held... released on the last word",
+   "extra": 1.2,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "10.11",
+   "t0": 804.1668,
+   "t1": 813.3335,
+   "rects": [
+    [
+     748,
+     21508,
+     357,
+     439
+    ],
+    [
+     1122,
+     21508,
+     358,
+     439
+    ]
+   ],
+   "slots": [
+    6.5026,
+    2.6641
+   ]
+  },
+  {
+   "ch": "10",
+   "panels": [
+    [
+     "42.1",
+     "They sign the keys of people they know."
+    ]
+   ],
+   "words": 23,
+   "cam": "push",
+   "note": "",
+   "act": "Passing the device round like a thermos.",
+   "out": "pose",
+   "snd": "Pencil becomes rhythm",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "10.12",
+   "t0": 813.3335,
+   "t1": 820.8335,
+   "rects": [
+    [
+     0,
+     21964,
+     402,
+     439
+    ]
+   ],
+   "slots": [
+    7.5
+   ]
+  },
+  {
+   "ch": "10",
+   "panels": [
+    [
+     "42.2",
+     "A secure link..."
+    ],
+    [
+     "42.3",
+     "...to people they trust..."
+    ],
+    [
+     "42.4",
+     "...and people THEY trust..."
+    ]
+   ],
+   "words": 15,
+   "cam": "pull",
+   "note": "Each cut doubles the scale.",
+   "act": "Links draw themselves, then hold.",
+   "out": "thru",
+   "snd": "Every link adds a voice to the chord",
+   "extra": 0,
+   "dur": 8.3,
+   "path": null,
+   "poc": null,
+   "id": "10.13",
+   "t0": 820.8335,
+   "t1": 829.1668,
+   "rects": [
+    [
+     420,
+     21964,
+     311,
+     439
+    ],
+    [
+     748,
+     21964,
+     357,
+     439
+    ],
+    [
+     1122,
+     21964,
+     358,
+     439
+    ]
+   ],
+   "slots": [
+    2.7592,
+    2.9265,
+    2.6476
+   ]
+  },
+  {
+   "ch": "10",
+   "panels": [
+    [
+     "43.1",
+     "...until they build a net."
+    ]
+   ],
+   "words": 5,
+   "cam": "path",
+   "note": "FOURTH REVEAL, the quiet one. The same static, now with something in it.",
+   "act": "Links pulse outward from him.",
+   "out": "thru",
+   "snd": "Full trust chord, warm, no bass drop",
+   "extra": 0,
+   "dur": 8.3,
+   "path": [
+    [
+     0,
+     235,
+     22553,
+     250
+    ],
+    [
+     1,
+     740,
+     22608,
+     370
+    ]
+   ],
+   "poc": null,
+   "id": "10.14",
+   "t0": 829.1668,
+   "t1": 840.0,
+   "rects": [
+    [
+     0,
+     22420,
+     1480,
+     377
+    ]
+   ],
+   "slots": [
+    10.8332
+   ],
+   "last": true
+  },
+  {
+   "ch": "11",
+   "panels": [
+    [
+     "44.1",
+     "A corridor through the crowd. He is at one end."
+    ],
+    [
+     "44.2",
+     "People at the other. \"Hi.\" \"Hey.\""
+    ]
+   ],
+   "words": 2,
+   "cam": "path",
+   "note": "One continuous track through the wall of the unreal, silent on both sides.",
+   "act": "Hands on the wall as he goes.",
+   "out": "iris",
+   "snd": "The crowd is loud; the corridor is not",
+   "extra": 0,
+   "dur": 9.2,
+   "path": [
+    [
+     0,
+     240,
+     23100,
+     420
+    ],
+    [
+     0.5,
+     740,
+     23100,
+     330
+    ],
+    [
+     1,
+     1220,
+     23090,
+     430
+    ]
+   ],
+   "poc": null,
+   "id": "11.01",
+   "t0": 840.0,
+   "t1": 849.1667,
+   "rects": [
+    [
+     0,
+     22814,
+     731,
+     574
+    ],
+    [
+     748,
+     22814,
+     732,
+     574
+    ]
+   ],
+   "slots": [
+    4.0867,
+    5.08
+   ]
+  },
+  {
+   "ch": "11",
+   "panels": [
+    [
+     "45.1",
+     "Where do you live? Boston. Ottawa. Toronto. Denver. St. Louis. ECHO."
+    ]
+   ],
+   "words": 12,
+   "cam": "push",
+   "note": "Same framing as \"Location?\" in chapter 2.",
+   "act": "Same bounce on each answer.",
+   "out": "pose",
+   "snd": "Celesta answers each place, the way it did when he was 11",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "11.02",
+   "t0": 849.1667,
+   "t1": 853.75,
+   "rects": [
+    [
+     0,
+     23405,
+     358,
+     439
+    ]
+   ],
+   "slots": [
+    4.5833
+   ]
+  },
+  {
+   "ch": "11",
+   "panels": [
+    [
+     "45.2",
+     "What is Ontario like? Great stargazing. \"Ooh, jealous!\" ECHO."
+    ]
+   ],
+   "words": 15,
+   "cam": "push",
+   "note": "Same framing, same extra beat.",
+   "act": "",
+   "out": "pose",
+   "snd": "The firefly note",
+   "extra": 1.2,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "11.03",
+   "t0": 853.75,
+   "t1": 860.4167,
+   "rects": [
+    [
+     374,
+     23405,
+     357,
+     439
+    ]
+   ],
+   "slots": [
+    6.6667
+   ]
+  },
+  {
+   "ch": "11",
+   "panels": [
+    [
+     "45.3",
+     "Games. A recipe. A song."
+    ],
+    [
+     "45.4",
+     "Tabletop night, people in their own rooms."
+    ]
+   ],
+   "words": 2,
+   "cam": "drift",
+   "note": "They have learned to be ordinary together.",
+   "act": "",
+   "out": "pose",
+   "snd": "Pizzicato returns, slower, older",
+   "extra": 0,
+   "dur": 5.8,
+   "path": null,
+   "poc": null,
+   "id": "11.04",
+   "t0": 860.4167,
+   "t1": 866.25,
+   "rects": [
+    [
+     748,
+     23405,
+     357,
+     439
+    ],
+    [
+     1122,
+     23405,
+     358,
+     439
+    ]
+   ],
+   "slots": [
+    2.9167,
+    2.9167
+   ]
+  },
+  {
+   "ch": "11",
+   "panels": [
+    [
+     "46.1",
+     "Meteor showers. A dark-sky map."
+    ]
+   ],
+   "words": 5,
+   "cam": "push",
+   "note": "Papers over shoulders.",
+   "act": "Pointing.",
+   "out": "pose",
+   "snd": "Strings gather",
+   "extra": 0,
+   "dur": null,
+   "path": null,
+   "poc": null,
+   "id": "11.05",
+   "t0": 866.25,
+   "t1": 868.75,
+   "rects": [
+    [
+     0,
+     23861,
+     358,
+     439
+    ]
+   ],
+   "slots": [
+    2.5
+   ]
+  },
+  {
+   "ch": "11",
+   "panels": [
+    [
+     "46.2",
+     "His desk. Nobody there."
+    ],
+    [
+     "46.3",
+     "Another desk. Nobody there."
+    ]
+   ],
+   "words": 0,
+   "cam": "hold",
+   "note": "The desk again. The chair has been pushed back.",
+   "act": "Nothing. The chair turns a few degrees.",
+   "out": "pose",
+   "snd": "Fan... then no fan",
+   "extra": 0,
+   "dur": 6.7,
+   "path": null,
+   "poc": null,
+   "id": "11.06",
+   "t0": 868.75,
+   "t1": 875.4167,
+   "rects": [
+    [
+     374,
+     23861,
+     357,
+     439
+    ],
+    [
+     748,
+     23861,
+     357,
+     439
+    ]
+   ],
+   "slots": [
+    3.3333,
+    3.3333
+   ]
+  },
+  {
+   "ch": "11",
+   "panels": [
+    [
+     "46.4",
+     "A car on a road."
+    ]
+   ],
+   "words": 0,
+   "cam": "path",
+   "note": "The first camera move over real ground.",
+   "act": "",
+   "out": "black",
+   "snd": "Road, window down",
+   "extra": 0,
+   "dur": 5,
+   "path": null,
+   "poc": null,
+   "id": "11.07",
+   "t0": 875.4167,
+   "t1": 880.4167,
+   "rects": [
+    [
+     1122,
+     23861,
+     358,
+     439
+    ]
+   ],
+   "slots": [
+    5.0
+   ]
+  },
+  {
+   "ch": "11",
+   "panels": [
+    [
+     "47.1",
+     "Six friends in a field at night. Birches, fireflies, meteors."
+    ]
+   ],
+   "words": 0,
+   "cam": "path",
+   "note": "Start on the stars. Tilt down, very slowly, until six small people are at the bottom of the frame. Then stop.",
+   "act": "They look up. A firefly passes. One meteor, late.",
+   "out": "hold",
+   "snd": "Motif on felt piano, a last note, then crickets. The music is gone before the picture",
+   "extra": 0,
+   "dur": 30,
+   "path": [
+    [
+     0,
+     1010,
+     24420,
+     190
+    ],
+    [
+     0.18,
+     960,
+     24430,
+     230
+    ],
+    [
+     0.72,
+     740,
+     24592,
+     540
+    ],
+    [
+     1,
+     740,
+     24592,
+     520
+    ]
+   ],
+   "poc": null,
+   "id": "11.08",
+   "t0": 880.4167,
+   "t1": 910.4167,
+   "rects": [
+    [
+     0,
+     24317,
+     1480,
+     549
+    ]
+   ],
+   "slots": [
+    30.0
+   ]
+  },
+  {
+   "ch": "11",
+   "panels": [
+    [
+     "credit",
+     "Title, attribution to Randall Munroe and xkcd, licence."
+    ]
+   ],
+   "words": 0,
+   "cam": "hold",
+   "note": "In the original lettering, under the same sky.",
+   "act": "",
+   "out": "hold",
+   "snd": "Night air, out",
+   "extra": 0,
+   "dur": 6.7,
+   "path": null,
+   "poc": null,
+   "id": "11.09",
+   "t0": 910.4167,
+   "t1": 920.0,
+   "rects": [
+    null
+   ],
+   "slots": [
+    9.5833
+   ],
+   "last": true
+  }
+ ]
+}

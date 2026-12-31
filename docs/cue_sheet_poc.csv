@@ -1,0 +1,30 @@
+start_s,frame_24fps,track,cue
+0,0,MUSIC,"Felt piano theme, tape air"
+1,24,LETTERING,He asks (pencil)
+3.1,74,LETTERING,Mom answers from off screen
+4.75,114,LETTERING,She needs the phone
+6.3,151,FOLEY,Small hop
+7.2,173,FOLEY,"Six footsteps, quieter behind the desk"
+8.25,198,FOLEY,Chair scrape
+9.5,228,FOLEY,"Sits, wood creak"
+9.65,232,FOLEY,Five keys
+10.15,244,FOLEY,Modem: dial tones
+10.7,257,FOLEY,Modem: carrier and wobble
+11.3,271,FOLEY,Modem: noise burst
+12.35,296,FOLEY,Three-note glass chime
+13.35,320,AMBIENCE,"Ink flood, low rush; warm synth swell begins"
+15,360,AMBIENCE,"Tube thump, mains hum"
+18.33,440,MUSIC,"Marimba, pizzicato, celesta, light chiptune; bubble pop"
+19,456,AMBIENCE,"Air, level follows his speed"
+21.7,521,LETTERING,Wheee; slide
+24.6,590,FOLEY,A room of soft pops notices him
+29,696,FOLEY,"Ten bubbles leave, one falling pop each"
+31.1,746,AMBIENCE,Room tone only
+34.3,823,MUSIC,Organ pedal
+37.2,893,LETTERING,He answers her
+41,984,MUSIC,"Strings, sub, piano sixteenths; crowd of pops becomes static"
+50,1200,MUSIC,"Hard cut, dome tail"
+50.9,1222,LETTERING,The last line
+53.25,1278,MUSIC,"Theme, last note withheld"
+55.6,1334,AMBIENCE,Static withdraws
+56.9,1366,MUSIC,"Rolled F add 9, out"

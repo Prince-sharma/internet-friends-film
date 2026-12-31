@@ -1,0 +1,117 @@
+/* Two inks, one hand. The lettering face is built from the comic's own letters (tools/build_font.py). */
+@font-face{font-family:"Internet Friends";src:url(assets/internet-friends.woff2) format("woff2");font-display:swap}
+:root{--ink:#000;--paper:#fff;--ghost:#6f6f6f;--night:#1b1b1b;--hand:"Internet Friends","Comic Neue","Comic Sans MS",cursive;--read:Verdana,"DejaVu Sans",Geneva,sans-serif;--w:1120px;--pad:clamp(20px,5vw,56px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 clamp(20px,1.1vw + 14px,25px)/1.4 var(--hand);overflow-x:clip;position:relative}
+h1,h2,h3{font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,5.6vw,72px)}
+h3{font-size:clamp(27px,3vw,37px);line-height:1.12}
+p{margin:0;text-wrap:pretty}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:4px}
+:focus-visible{outline:4px solid currentColor;outline-offset:5px;border-radius:6px}
+.btn{font:inherit;font-size:clamp(24px,2vw + 12px,32px);line-height:1;display:inline-block;background:var(--paper);color:var(--ink);text-decoration:none;border:3.5px solid var(--ink);border-radius:18px 40px 22px 46px/44px 20px 42px 18px;padding:.62em 1em .56em;cursor:pointer}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn:active{transform:translateY(2px) rotate(-.6deg)}
+.wrap{max-width:calc(var(--w) + 2*var(--pad));margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px}
+
+/* the first scene, drawn live */
+.hero{min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;text-align:center;position:relative}
+.hero h1{font-size:clamp(54px,11.4vw,168px);line-height:.92;padding:clamp(22px,4vh,46px) 12px 0;letter-spacing:-.01em}
+.hero .sub{margin-top:.5em;padding:0 20px}
+.stage{position:relative;min-height:0;display:grid;place-items:center}
+.stage canvas{display:block;width:min(100vw,calc((100svh - 330px)*16/9));min-width:min(100vw,560px);aspect-ratio:16/9;transform-origin:50% 50%}
+.hero .do{display:flex;gap:18px 34px;justify-content:center;align-items:center;flex-wrap:wrap;padding:0 20px clamp(26px,5vh,48px)}
+.hero h1,.hero .sub,.hero .do{transition:opacity .5s}
+.going .hero h1,.going .hero .sub,.going .hero .do{opacity:0;pointer-events:none}
+.trip{position:fixed;inset:0;z-index:50;background:#fff;display:grid;place-items:center;overflow:hidden;opacity:1}
+.trip canvas{transition:transform 1.5s cubic-bezier(.4,0,.2,1);flex:none}
+.trip button{position:absolute;right:20px;bottom:20px;font-size:20px;mix-blend-mode:difference;background:none;border-color:#fff;color:#fff}
+
+/* the dashed line and the one who leaves it */
+#way{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:1;mix-blend-mode:difference;overflow:visible}
+#way path{fill:none;stroke:#fff;stroke-width:3.4;stroke-linecap:round}
+#me{position:absolute;left:0;top:0;width:104px;margin:-46px 0 0 -52px;z-index:1;mix-blend-mode:difference;background:none;border:0;padding:0;cursor:pointer;will-change:transform}
+#me img{width:100%;filter:invert(1)}
+#me span{position:absolute;left:50%;top:-34px;transform:translateX(-50%);color:#fff;font:26px var(--hand);opacity:0;transition:opacity .2s;white-space:nowrap}
+#me.whee span{opacity:1}
+main>*{position:relative}
+main .up{position:relative;z-index:2}
+
+/* the comic */
+.comic{padding:clamp(70px,12vh,140px) 0 clamp(80px,14vh,160px)}
+.comic .in{max-width:21em}.comic .in p{margin-top:.7em}
+.strip{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(12px,1.8vw,22px);margin:clamp(34px,6vh,64px) 0}
+.strip figure{margin:0;background:#fff}.strip img{width:100%;height:100%;object-fit:contain}
+.p1{grid-column:1/8}.p2{grid-column:9/13;align-self:end}.p3{grid-column:1/6}.p4{grid-column:8/13}.p5{grid-column:1/13}.p6{grid-column:1/8}.p7{grid-column:9/13;align-self:end}
+.comic .out{max-width:22em;margin-left:auto}.comic .out .btn{margin-top:.8em}
+
+/* the monitor */
+.film{background:#000;color:#fff;padding:clamp(90px,15vh,170px) 0 clamp(80px,12vh,140px)}
+.film h2{text-align:center}
+.crt{position:relative;z-index:2;max-width:1060px;margin:clamp(30px,6vh,60px) auto 0;background:linear-gradient(#3a3a3a,#242424 12%,#1d1d1d 82%,#303030);border:3px solid #8a8a8a;border-radius:2.6% 3.4% 3% 2.4%/4% 3.4% 4.4% 3.8%;padding:clamp(12px,3vw,36px) clamp(12px,3vw,36px) 0}
+.crt video{display:block;width:100%;aspect-ratio:16/9;background:#fff;border-radius:10px 14px 12px 16px/14px 10px 16px 12px;box-shadow:0 0 90px rgba(255,255,255,.22)}
+.crt .keys{display:flex;gap:9px;justify-content:flex-end;padding:clamp(10px,1.5vw,17px) 2px}
+.crt .keys i{width:30px;height:9px;border:2px solid #8a8a8a;border-radius:3px 4px 3px 5px}
+.crt .play{position:absolute;left:0;right:0;bottom:19%;margin:auto;width:max-content;z-index:2}
+.foot{width:min(300px,34%);height:34px;margin:0 auto;border:3px solid #8a8a8a;border-top:0;background:#242424;clip-path:polygon(12% 0,88% 0,100% 100%,0 100%)}
+.film .under{text-align:center;margin-top:1.6em}.film .links{display:flex;gap:12px 36px;justify-content:center;flex-wrap:wrap;margin-top:1em}
+
+/* what comes next */
+.next{padding:clamp(100px,16vh,180px) 0 40px}
+.next .in{max-width:23em}.next .in p{margin-top:.7em}
+.todos{list-style:none;margin:clamp(80px,14vh,150px) 0 0;padding:0;display:grid;gap:clamp(48px,9vh,96px)}
+.todo{display:grid;grid-template-columns:230px minmax(0,540px);gap:clamp(20px,4vw,54px);align-items:start;width:max-content;max-width:100%}
+.todo>div:last-child{padding-top:34px}
+.todo:nth-child(4n+1){margin-left:12%}.todo:nth-child(4n+2){margin-left:20%}.todo:nth-child(4n+3){margin-left:10%}.todo:nth-child(4n+4){margin-left:18%}
+.bub{position:relative;width:230px;height:220px;display:grid;place-items:center;z-index:2}
+.bub .ring{position:absolute;inset:0;width:100%;height:100%;background:radial-gradient(closest-side,#fff 97%,transparent 98%)}
+.bub .fig{position:relative;max-width:66%;max-height:62%}
+.todo.big{grid-template-columns:300px minmax(0,540px);margin-left:6%}.todo.big .bub{width:300px;height:286px}.todo.big+.todo.big{margin-left:14%}.todo.big>div:last-child{padding-top:62px}
+.todo h3{display:flex;gap:.5em;align-items:baseline}
+.box{flex:none;width:.78em;height:.74em;border:3px solid var(--ink);border-radius:3px 5px 4px 6px;transform:rotate(-2deg) translateY(.06em)}
+.todo p{margin-top:.45em}
+.todo details{margin-top:.6em}
+.todo summary{cursor:pointer;width:max-content;max-width:100%;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em;list-style:none}
+.todo summary::-webkit-details-marker{display:none}
+.todo summary:hover{text-decoration-thickness:4px}
+.todo details>div{border-left:3px solid var(--ink);padding-left:.9em;margin-top:.7em;font-size:.86em}
+.todo details p:first-child{margin-top:0}
+.todo .bub:hover .fig,.todo:has(details[open]) .fig{animation:float 3.6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:none}30%{transform:translate(3px,-7px) rotate(4deg)}70%{transform:translate(-4px,4px) rotate(-3deg)}}
+.stretch{margin-top:clamp(110px,18vh,190px)}.stretch p{margin-top:.5em;max-width:24em}
+
+/* three empty chairs */
+.help{padding:clamp(120px,20vh,220px) 0 clamp(90px,14vh,150px)}
+.help .in{max-width:22em}.help .in p{margin-top:.7em}
+.chairs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:clamp(40px,7vh,80px)}
+.chairs a{text-decoration:none;display:flex;flex-direction:column;align-items:center;text-align:center;gap:20px;padding-top:12px}
+.chairs img{height:clamp(130px,19vw,220px);transform-origin:50% 96%;transition:transform .7s cubic-bezier(.3,1.4,.5,1)}
+.chairs a:hover img,.chairs a:focus-visible img{transform:scaleX(-1)}
+.chairs b{font-weight:400;font-size:clamp(25px,2.8vw,34px);line-height:1.1;border-bottom:3px solid var(--ink)}
+.chairs span{max-width:13em;font-size:.88em}
+.note{margin-top:2.4em;font-size:.86em;color:#333}
+
+/* goodnight */
+.night{background:#141414 url(art/field.webp) 50% 100%/cover no-repeat;color:#fff;min-height:min(100svh,66vw);display:grid;align-content:start;text-align:center;padding:clamp(60px,10vh,120px) var(--pad) clamp(300px,34vw,460px);text-shadow:0 0 14px #000}
+.night h2{font-size:clamp(34px,5vw,64px)}
+.night p{max-width:34em;margin:1.1em auto 0;font-size:.82em}
+.fly{position:absolute;width:5px;height:5px;border-radius:50%;background:#fff;box-shadow:0 0 14px 5px rgba(255,255,255,.55);opacity:0;animation:fly 7s infinite}
+@keyframes fly{0%,62%,100%{opacity:0;transform:none}70%{opacity:.95}82%{opacity:.1;transform:translate(16px,-20px)}}
+
+@media (max-width:760px){
+ .strip{grid-template-columns:repeat(2,1fr)}.strip figure{grid-column:auto;margin:0}.p1,.p5,.p7{grid-column:1/3!important}.p5{overflow:hidden}.p5 img{width:230%;max-width:none;height:auto;margin-left:-52%}.p7{width:74%;margin-left:auto!important}
+ .p6{grid-column:1/3!important}
+ .todo>div:last-child,.todo.big>div:last-child{padding-top:0}
+ .todo,.todo.big{grid-template-columns:1fr;width:auto;margin-left:0!important;gap:10px}.todo.big .bub,.bub{width:180px;height:172px}.todo:nth-child(even) .bub{margin-left:auto}
+ .chairs{gap:10px}.chairs span{display:none}.chairs b{font-size:21px}
+ .in p{padding-right:40px}
+ .night{background-position:58% 100%}
+ #me{width:74px;margin:-33px 0 0 -37px}
+ .stage canvas{width:100vw}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

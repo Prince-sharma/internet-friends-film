@@ -1,0 +1,5 @@
+// node src/film-stills.mjs out.png cols width  t | shot@fraction ...
+import { A, IF, F, createCanvas } from './film-host.mjs'; import { writeFileSync } from 'node:fs';
+const [out, cols, w, ...ts] = process.argv.slice(2), n = +cols, W = +w, H = Math.round(W * 9 / 16), T = ts.map(q => { if (!/^\d+\.\d\d(@|$)/.test(q)) return +q.replace('t', ''); const [id, f] = q.split('@'), s = F.S[id]; if (!s) { console.log('no', id); return NaN; } return s.t0 + (s.t1 - s.t0) * +(f || .8); }).filter(isFinite), S = createCanvas(n * W + (n - 1) * 6, Math.ceil(T.length / n) * (H + 6)), s = S.getContext('2d'); s.fillStyle = '#c33'; s.fillRect(0, 0, S.width, S.height);
+const c = createCanvas(W, H), x = c.getContext('2d'); T.forEach((t, i) => { const a = performance.now(); F.draw(x, W, H, t, A); s.drawImage(c, i % n * (W + 6), Math.floor(i / n) * (H + 6)); s.fillStyle = '#d00'; s.font = '15px sans-serif'; s.fillText(ts[i] + '  ' + t.toFixed(1) + '  ' + Math.round(performance.now() - a) + 'ms', i % n * (W + 6) + 6, Math.floor(i / n) * (H + 6) + H - 6); });
+writeFileSync(out, S.toBuffer('image/png'));

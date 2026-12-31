@@ -1,0 +1,15 @@
+# remade by the scripts, or too big for git (the finished film is on the Releases page)
+project/node_modules/
+project/renders/
+project/audio/*.wav
+project/audio/stems/
+project/audio/film_stems/
+.venv/
+__pycache__/
+previews/
+project/motion/
+tools/build_motion.py
+source/page.html
+source/crop.png
+.DS_Store
+.claude/
