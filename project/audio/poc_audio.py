@@ -1,6 +1,6 @@
 """Score + Foley for the proof of concept, cut to timing/poc.json. Writes one WAV per stem and the mix."""
 import json,os,sys,numpy as np,soundfile as sf
-sys.path.insert(0,os.path.dirname(__file__));from synth import *
+HERE=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,HERE);os.chdir(os.path.dirname(HERE));from synth import *
 J=json.load(open('timing/poc.json'));T=J['T'];D=T['dur'];B=60/72;b=lambda x:x*B
 rng=np.random.RandomState(7)
 piano,play,orgs,strg,elec=[Bus(D+4) for _ in range(5)];fol,atm,ink=[Bus(D+4) for _ in range(3)]
