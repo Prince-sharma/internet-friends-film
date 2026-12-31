@@ -1,0 +1,11 @@
+# Python 3.12 or newer
+numpy==2.6.0
+scipy==1.18.1
+soundfile==0.14.0
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+potracer==0.0.4
+fonttools==4.69.1
+brotli==1.2.1
+# only tools/rig.py needs this, and it has no build for Python 3.15 yet
+scikit-image==0.26.0; python_version < "3.15"

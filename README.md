@@ -20,7 +20,7 @@ Directed by Prince Sharma. Story breakdown, code and score made with Claude.
 - `docs/shot_list.csv`, `docs/cue_sheet.csv`
 
 ## Set up
-You need Python 3, Node and ffmpeg.
+You need Python 3.12 or newer, Node and ffmpeg.
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt

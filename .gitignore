@@ -13,3 +13,5 @@ source/page.html
 source/crop.png
 .DS_Store
 .claude/
+
+agent-guidance*
